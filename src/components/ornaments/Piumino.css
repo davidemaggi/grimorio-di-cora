@@ -46,3 +46,31 @@
     transform: translateY(-14%);
   }
 }
+
+/* Acquerello: stesse pose, fatte con il movimento invece che con il disegno. */
+.piumino--painted {
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.piumino--painted.piumino--perch {
+  transform-origin: bottom center;
+  animation: piumino-sway 6s ease-in-out infinite;
+}
+
+@keyframes piumino-sway {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-2.5deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .piumino--painted {
+    animation: none !important;
+  }
+}

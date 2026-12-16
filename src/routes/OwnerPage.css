@@ -55,7 +55,7 @@
 }
 
 .owner__owl {
-  width: clamp(64px, 18vw, 120px);
+  width: clamp(84px, 24vw, 150px);
 }
 
 .owner__label {

@@ -3,7 +3,7 @@
 > File generato da `npm run images:manifest`: non modificarlo a mano.
 > Lo stesso elenco, in formato macchina, è in `images.manifest.json`.
 
-Totale: **216** immagini, di cui **0** da fare.
+Totale: **217** immagini, di cui **0** da fare.
 Ogni immagine mancante è sostituita nell’app da una tavola incisa con la descrizione: niente si rompe.
 
 ## Guida di stile (vale per tutte le immagini)
@@ -41,7 +41,7 @@ ferro-gallico, rubriche in vermiglio, campi blu lapislazzuli, foglia d'oro. Le i
 3. Salvala nel percorso indicato dentro `public/` (l’icona va invece in `assets/`).
 4. Esegui `npm run images:manifest` per aggiornare lo stato in questo file.
 
-## Interfaccia (5)
+## Interfaccia (6)
 
 ### `public/images/ui/intro.webp`
 
@@ -91,6 +91,16 @@ Sigillo di ceralacca rosso vermiglio visto dall’alto, bordo irregolare, al cen
 
 ```text
 Texture di vello chiaro (#f1e2bd), ripetibile senza giunture su tutti i lati, fibre sottili e macchie leggerissime. Molto chiara e uniforme, senza bordi scuri né vignettatura.
+```
+
+### `public/images/ui/piumino.webp`
+
+- **Stato:** ✅ presente
+- **Dimensioni:** 548×624 (7:8), sfondo trasparente
+- **Contesto:** Mascotte nelle prime pagine (copertina, “questo libro appartiene a”, indice, “magia riuscita”). La versione attuale è ritagliata dal foglio di riferimento.
+
+```text
+Il gufetto Piumino di fronte, a figura intera, come nel foglio di riferimento assets/reference/piumino.png: tondo e soffice, piume marroni, pancia e faccia color crema, grandi occhi ambra, cappellino a punta blu notte con bordo e stellina d’oro. Sguardo dolce verso chi guarda. Nessuna ombra a terra, sfondo trasparente.
 ```
 
 ## Intestazioni delle materie (7)

@@ -1,5 +1,9 @@
 // Piumino, il gufetto con il cappellino a punta che abita i margini del Grimorio.
-// Disegnato in SVG: tre pose e una versione "impressa in oro" per la copertina.
+// Di norma è l'acquerello di images/ui/piumino.webp; se l'immagine manca resta il disegno SVG
+// (tre pose). La versione "impressa in oro" per i sigilli è sempre SVG.
+import { useState } from 'react'
+import { assetUrl } from '../../lib/assets'
+import { imagePaths } from '../../content/paths'
 import './Piumino.css'
 
 type Pose = 'perch' | 'cheer' | 'peek'
@@ -12,6 +16,23 @@ interface Props {
 }
 
 export function Piumino({ pose = 'perch', stamp = false, className = '' }: Props) {
+  const [missing, setMissing] = useState(false)
+  if (stamp || missing) return <PiuminoDrawing pose={pose} stamp={stamp} className={className} />
+  return (
+    <img
+      src={assetUrl(imagePaths.ui.piumino)}
+      alt=""
+      aria-hidden="true"
+      draggable={false}
+      width={548}
+      height={624}
+      className={`piumino piumino--painted piumino--${pose} ${className}`}
+      onError={() => setMissing(true)}
+    />
+  )
+}
+
+function PiuminoDrawing({ pose = 'perch', stamp = false, className = '' }: Props) {
   const c = stamp
     ? {
         body: 'none',

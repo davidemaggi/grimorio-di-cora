@@ -71,6 +71,14 @@ export const UI_IMAGES: { path: string; size: Size; prompt: string; context: str
       'Texture di vello chiaro (#f1e2bd), ripetibile senza giunture su tutti i lati, fibre sottili e macchie leggerissime. Molto chiara e uniforme, senza bordi scuri né vignettatura.',
     context: 'Carta di tutte le pagine, ripetuta a mosaico: deve essere seamless.',
   },
+  {
+    path: imagePaths.ui.piumino,
+    size: { width: 548, height: 624, aspect: '7:8', transparent: true },
+    prompt:
+      'Il gufetto Piumino di fronte, a figura intera, come nel foglio di riferimento assets/reference/piumino.png: tondo e soffice, piume marroni, pancia e faccia color crema, grandi occhi ambra, cappellino a punta blu notte con bordo e stellina d’oro. Sguardo dolce verso chi guarda. Nessuna ombra a terra, sfondo trasparente.',
+    context:
+      'Mascotte nelle prime pagine (copertina, “questo libro appartiene a”, indice, “magia riuscita”). La versione attuale è ritagliata dal foglio di riferimento.',
+  },
 ]
 
 const sizeFields = (s: Size) => ({

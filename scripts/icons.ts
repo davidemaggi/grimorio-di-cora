@@ -16,11 +16,24 @@ if (!existsSync(master)) {
   execFileSync('npx', ['tsx', resolve(root, 'scripts/placeholder-icon.ts')], { stdio: 'inherit' })
 }
 
+// Il master ha già lo sfondo bordeaux a tutta pagina e il libro al centro con margine sicuro:
+// niente cornice aggiunta (il preset di serie la farebbe bianca su maskable e Apple).
+const bordeaux = { r: 0x58, g: 0x01, b: 0x0d, alpha: 1 }
+const preset = {
+  transparent: {
+    sizes: [64, 192, 512],
+    favicons: [[48, 'favicon.ico']] as [number, string][],
+    padding: 0,
+  },
+  maskable: { sizes: [512], padding: 0, resizeOptions: { background: bordeaux } },
+  apple: { sizes: [180], padding: 0, resizeOptions: { background: bordeaux } },
+}
+
 mkdirSync(outDir, { recursive: true })
 const plan = await instructions({
   imageResolver: () => readFileSync(master),
   imageName: 'icon-master.png',
-  preset: 'minimal-2023',
+  preset,
   basePath: '/',
   htmlLinks: { xhtml: false, includeId: false },
   resolveSvgName: (name) => name,

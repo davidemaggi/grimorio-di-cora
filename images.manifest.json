@@ -57,6 +57,17 @@
       "present": true
     },
     {
+      "path": "images/ui/piumino.webp",
+      "kind": "ui",
+      "prompt": "Il gufetto Piumino di fronte, a figura intera, come nel foglio di riferimento assets/reference/piumino.png: tondo e soffice, piume marroni, pancia e faccia color crema, grandi occhi ambra, cappellino a punta blu notte con bordo e stellina d’oro. Sguardo dolce verso chi guarda. Nessuna ombra a terra, sfondo trasparente.",
+      "context": "Mascotte nelle prime pagine (copertina, “questo libro appartiene a”, indice, “magia riuscita”). La versione attuale è ritagliata dal foglio di riferimento.",
+      "width": 548,
+      "height": 624,
+      "aspect": "7:8",
+      "transparent": true,
+      "present": true
+    },
+    {
       "path": "images/y1/pozioni/header.webp",
       "kind": "header",
       "prompt": "Un tavolo da laboratorio magico visto di lato: un piccolo calderone di vetro da cui esce schiuma colorata, vasetti con etichette senza scritte, un cucchiaio di legno. La bambina apprendista, di spalle, mescola con attenzione mentre il gufetto mascotte guarda curioso.",

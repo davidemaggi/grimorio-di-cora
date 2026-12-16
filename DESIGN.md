@@ -54,8 +54,9 @@ della materia, sempre su vello e mai come fondo di un testo lungo.
 - `IlluminatedTitle`: titolo con iniziale miniata. Variante `hero` per "magia riuscita!".
 - `CornerOrnament`: angolare a girali d'oro, ribaltato con `transform: scale()` sui quattro angoli.
 - `Fleuron`: separatore a fiore tra le sezioni.
-- `Piumino`: il gufetto mascotte, in SVG, con le pose `perch`, `cheer` e `peek`. La variante
-  `stamp` è monocroma, per sigilli e medaglioni.
+- `Piumino`: il gufetto mascotte. Mostra l'acquerello `images/ui/piumino.webp` e anima le pose
+  `perch` (dondolio), `cheer` (saltello) e `peek`; se l'immagine manca torna al disegno SVG. La
+  variante `stamp` è sempre SVG monocromo, per i sigilli.
 - `Icon`: set di icone a tratto disegnate per il libro (frecce, altoparlante, stella, chiave,
   clessidra, calendario, lucchetto, spunta, libro, scintilla...). Niente emoji nell'interfaccia,
   tranne 🔊 nei testi della guida.
@@ -64,7 +65,7 @@ della materia, sempre su vello e mai come fondo di un testo lungo.
 
 - **Pagina:** vello con grana SVG e ombra interna verso la costa. Su tablet è centrata, con
   larghezza massima.
-- **Copertina:** tela `--bookcloth` con quattro angolari d'oro, un medaglione con Piumino e il
+- **Copertina:** tela `--bookcloth` con quattro angolari d'oro, un medaglione di vello con Piumino dipinto e il
   titolo in oro sbalzato (con `text-shadow`, non testo a gradiente). Il risguardo interno è lapis.
 - **Miniature (illustrazioni):** cornice d'oro doppia. Le proporzioni sono 4:3 per i passi, 16:10
   per le copertine e 16:7 per le intestazioni. Se l'immagine manca, compare una tavola incisa con

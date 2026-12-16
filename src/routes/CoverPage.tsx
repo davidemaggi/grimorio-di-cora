@@ -61,7 +61,7 @@ export function CoverPage() {
               <CornerOrnament className="cover__corner cover__corner--bl" />
               <CornerOrnament className="cover__corner cover__corner--br" />
               <div className="cover__medallion" aria-hidden="true">
-                <Piumino stamp />
+                <Piumino pose="perch" />
               </div>
               <h1 className="cover__title">{book.config.bookTitle}</h1>
               <span className="cover__rule" aria-hidden="true" />
