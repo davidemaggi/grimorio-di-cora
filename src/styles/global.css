@@ -1,0 +1,162 @@
+/* Stili globali del Grimorio: mobile first (telefono in verticale), poi tablet. */
+@import '@fontsource/andika/latin-400.css';
+@import '@fontsource/andika/latin-700.css';
+@import '@fontsource/cinzel-decorative/latin-700.css';
+
+:root {
+  --parchment: #f3e6c4;
+  --parchment-light: #faf3df;
+  --parchment-dark: #e6d3a3;
+  --ink: #2a1a0e;
+  --ink-soft: #5a4128;
+  --bordeaux: #5b1a1a;
+  --bordeaux-light: #7a2a2a;
+  --forest: #2f4a2c;
+  --gold: #b8892b;
+  --gold-light: #e2c26a;
+  --amber: #c97c1d;
+  --leather: #4a2416;
+
+  --font-body: 'Andika', 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --font-title: 'Cinzel Decorative', 'Andika', serif;
+
+  /* Corpo ≥ 28px sul telefono, cresce un po' sul tablet. */
+  --text-body: clamp(28px, 2.2vw + 20px, 36px);
+  --text-title: clamp(40px, 4vw + 26px, 64px);
+  --text-subtitle: clamp(32px, 2.5vw + 22px, 44px);
+  --touch: 64px;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  color-scheme: light;
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: 1.35;
+  color: var(--ink);
+  background: var(--leather);
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100dvh;
+}
+
+body {
+  overscroll-behavior: none;
+}
+
+/* I testi per la bambina sono scritti in minuscolo nei contenuti e diventano MAIUSCOLI qui. */
+.kid-text,
+h1,
+h2,
+h3 {
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+h1,
+h2 {
+  font-family: var(--font-title);
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0;
+  color: var(--bordeaux);
+}
+
+h1 {
+  font-size: var(--text-title);
+}
+
+h2 {
+  font-size: var(--text-subtitle);
+}
+
+h3 {
+  font-size: var(--text-body);
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+button,
+a {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  background: none;
+  padding: 0;
+  touch-action: manipulation;
+}
+
+:focus-visible {
+  outline: 4px solid var(--amber);
+  outline-offset: 3px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Pulsante grande, area di tocco ≥ 56px (usiamo 64px). */
+.big-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4em;
+  min-height: var(--touch);
+  min-width: var(--touch);
+  padding: 0.25em 0.8em;
+  border-radius: 999px;
+  background: var(--bordeaux);
+  color: var(--parchment-light);
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow:
+    0 3px 0 #3a0e0e,
+    0 6px 14px rgb(0 0 0 / 0.25);
+}
+
+.big-button:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #3a0e0e;
+}
+
+.big-button--ghost {
+  background: var(--parchment-light);
+  color: var(--bordeaux);
+  border: 3px solid var(--bordeaux);
+  box-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

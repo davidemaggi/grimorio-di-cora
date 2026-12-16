@@ -1,0 +1,9 @@
+{
+  "id": "pozioni",
+  "title": "pozioni",
+  "spell": "bollibollus!",
+  "description": "pozioni che fanno schiuma, cambiano colore e si muovono da sole.",
+  "order": 1,
+  "color": "#7a2e4a",
+  "headerPrompt": "Un tavolo da laboratorio magico visto di lato: un piccolo calderone di vetro da cui esce schiuma colorata, vasetti con etichette senza scritte, un cucchiaio di legno. La bambina apprendista, di spalle, mescola con attenzione mentre il gufetto mascotte guarda curioso."
+}

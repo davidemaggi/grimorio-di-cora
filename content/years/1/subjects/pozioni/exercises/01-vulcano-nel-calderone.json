@@ -1,0 +1,68 @@
+{
+  "id": "vulcano-nel-calderone",
+  "title": "il vulcano nel calderone",
+  "subtitle": "una pozione che sale e trabocca!",
+  "withAdult": true,
+  "durationMin": 15,
+  "difficulty": 1,
+  "hazards": ["liquid", "mess"],
+  "materials": [
+    "un bicchiere: sarà il calderone",
+    "un vassoio con il bordo",
+    "bicarbonato",
+    "aceto",
+    "colorante alimentare",
+    "un cucchiaino"
+  ],
+  "adultNotes": {
+    "materials": [
+      "Bicarbonato di sodio (2 cucchiaini)",
+      "Aceto bianco (circa mezzo bicchiere, 100 ml)",
+      "Colorante alimentare liquido o in gel",
+      "Un goccio di detersivo per piatti (facoltativo: la schiuma dura di più)",
+      "Un vassoio o una teglia con il bordo e un rotolo di carta da cucina"
+    ],
+    "safety": [
+      "Lavorate su un vassoio con il bordo: la schiuma trabocca, ed è proprio il bello.",
+      "L'aceto brucia se finisce negli occhi: tenete voi la bottiglia e versate insieme a lei.",
+      "La pozione non si beve: ditelo prima di cominciare, senza spaventarla.",
+      "Alla fine lavatevi le mani e buttate tutto nel lavandino con molta acqua."
+    ],
+    "secret": "Il bicarbonato è una base e l'aceto contiene acido acetico: quando si incontrano producono anidride carbonica. Le bollicine di gas spingono su il liquido, che trabocca come un vulcano. Il detersivo intrappola le bollicine e rende la schiuma più alta e duratura. Se volete ripetere, svuotate e ricominciate: con lo stesso bicarbonato la reazione si esaurisce."
+  },
+  "coverPrompt": "Un bicchiere di vetro trasformato in calderone magico, appoggiato su un vassoio, da cui trabocca una schiuma viola brillante come un piccolo vulcano. Il gufetto mascotte salta indietro sorpreso, con le piume arruffate. Gocce di schiuma ovunque, atmosfera allegra.",
+  "steps": [
+    {
+      "text": "metti il calderone in mezzo al vassoio. il vassoio protegge il tavolo.",
+      "imageAlt": "un bicchiere al centro di un vassoio",
+      "imagePrompt": "Vista dall'alto di un tavolo di legno. Le mani di una bambina appoggiano un bicchiere di vetro vuoto esattamente al centro di un vassoio con il bordo. Il gufetto mascotte, seduto sul bordo del vassoio, indica il centro con un'ala."
+    },
+    {
+      "text": "metti due cucchiaini di bicarbonato nel calderone. è una polvere bianca.",
+      "imageAlt": "un cucchiaino versa polvere bianca nel bicchiere",
+      "imagePrompt": "Primo piano: la mano di una bambina tiene un cucchiaino colmo di polvere bianca e la fa cadere dentro il bicchiere di vetro sul vassoio. Una piccola nuvoletta di polvere. Accanto, una scatola di cartone senza scritte."
+    },
+    {
+      "text": "aggiungi qualche goccia di colorante. scegli il tuo colore magico!",
+      "imageAlt": "gocce di colore cadono nel bicchiere",
+      "imagePrompt": "Primo piano: le dita di una bambina stringono una boccetta e fanno cadere tre gocce viola dentro il bicchiere con la polvere bianca. Il gufetto mascotte osserva da vicino, con gli occhi spalancati per la curiosità."
+    },
+    {
+      "text": "chiedi all'adulto di versare l'aceto con te. versate tutto insieme!",
+      "imageAlt": "una mano grande e una piccola versano l'aceto",
+      "imagePrompt": "Una mano adulta e una mano di bambina tengono insieme una caraffa trasparente e versano un liquido chiaro nel bicchiere sul vassoio. Le prime bollicine colorate cominciano a salire."
+    },
+    {
+      "text": "di' la formula: bollibollus! guarda la pozione che sale e trabocca!",
+      "imageAlt": "la schiuma viola trabocca dal bicchiere",
+      "imagePrompt": "La bambina apprendista, vista di lato, alza le braccia con gioia mentre una schiuma viola sale dal bicchiere e scende sul vassoio come la lava di un vulcano. Il gufetto mascotte applaude con le ali. Piccole scintille dorate nell'aria."
+    }
+  ],
+  "finalMessage": "hai creato un vulcano nel calderone. sei una vera pozionista!",
+  "sticker": {
+    "id": "calderone-schiumoso",
+    "label": "calderone schiumoso",
+    "prompt": "Adesivo rotondo: un piccolo calderone nero con schiuma viola che trabocca e tre bollicine dorate, contorno bianco spesso da adesivo, sfondo trasparente."
+  },
+  "interactive": { "component": "cauldron-ingredients", "afterStep": 1 }
+}
