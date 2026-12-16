@@ -14,6 +14,8 @@ ferro-gallico, rubriche in vermiglio, campi blu lapislazzuli, foglia d'oro. Le i
   mette l'app). Niente cornici: le disegna l'app.
 - **Persone:** una bambina di circa 6 anni vista di spalle o di tre quarti, oppure solo le mani.
   Nessun volto realistico, nessuna somiglianza con persone vere.
+- **Riferimenti:** i fogli dei personaggi sono in `assets/reference/` (`piumino.png`,
+  `apprendista.png`). Usali sempre, così i personaggi restano uguali in tutto il libro.
 - **Mascotte:** Piumino, un gufetto marrone tondo con pancia color crema, grandi occhi rotondi e un
   cappellino a punta blu lapislazzuli con una stellina d'oro. Compare quando il prompt lo nomina.
 - **Mondo originale:** nessun riferimento a saghe, scuole, casate, bacchette o incantesimi famosi.

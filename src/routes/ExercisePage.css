@@ -239,3 +239,9 @@
 .page--ribbon .page-dots + :is(.ex-opening, .ex-done, .cauldron-game) > :first-child {
   padding-right: 72px;
 }
+
+/* L'illustrazione del passo si ferma prima del nastro: in alto a destra spesso c'è Piumino. */
+.page--ribbon .page-dots + .ex-step > .ex-step__image {
+  width: calc(100% - 64px);
+  align-self: flex-start;
+}

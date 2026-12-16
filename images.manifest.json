@@ -1,5 +1,5 @@
 {
-  "placeholderIcon": true,
+  "placeholderIcon": false,
   "images": [
     {
       "path": "images/ui/intro.webp",
@@ -10,7 +10,7 @@
       "height": 1920,
       "aspect": "9:16",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/ui/cover-closed.webp",
@@ -21,7 +21,7 @@
       "height": 1620,
       "aspect": "2:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/ui/cover-open.webp",
@@ -32,7 +32,7 @@
       "height": 1080,
       "aspect": "3:2",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/ui/seal.webp",
@@ -43,7 +43,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/ui/parchment.webp",
@@ -54,7 +54,7 @@
       "height": 1024,
       "aspect": "1:1",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/header.webp",
@@ -65,7 +65,7 @@
       "height": 700,
       "aspect": "16:7",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/vulcano-nel-calderone/cover.webp",
@@ -76,7 +76,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/vulcano-nel-calderone/step-01.webp",
@@ -87,7 +87,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/vulcano-nel-calderone/step-02.webp",
@@ -98,7 +98,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/vulcano-nel-calderone/step-03.webp",
@@ -109,7 +109,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/vulcano-nel-calderone/step-04.webp",
@@ -120,7 +120,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/vulcano-nel-calderone/step-05.webp",
@@ -131,7 +131,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/calderone-schiumoso.webp",
@@ -142,7 +142,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/pozione-cambia-colore/cover.webp",
@@ -153,7 +153,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/pozione-cambia-colore/step-01.webp",
@@ -164,7 +164,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/pozione-cambia-colore/step-02.webp",
@@ -175,7 +175,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/pozione-cambia-colore/step-03.webp",
@@ -186,7 +186,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/pozione-cambia-colore/step-04.webp",
@@ -197,7 +197,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/pozione-cambia-colore/step-05.webp",
@@ -208,7 +208,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/pozione-arcobaleno.webp",
@@ -219,7 +219,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/latte-magico/cover.webp",
@@ -230,7 +230,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/latte-magico/step-01.webp",
@@ -241,7 +241,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/latte-magico/step-02.webp",
@@ -252,7 +252,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/latte-magico/step-03.webp",
@@ -263,7 +263,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/latte-magico/step-04.webp",
@@ -274,7 +274,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/latte-magico/step-05.webp",
@@ -285,7 +285,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/latte-danzante.webp",
@@ -296,7 +296,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/fango-che-obbedisce/cover.webp",
@@ -307,7 +307,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/fango-che-obbedisce/step-01.webp",
@@ -318,7 +318,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/fango-che-obbedisce/step-02.webp",
@@ -329,7 +329,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/fango-che-obbedisce/step-03.webp",
@@ -340,7 +340,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/fango-che-obbedisce/step-04.webp",
@@ -351,7 +351,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/fango-che-obbedisce/step-05.webp",
@@ -362,7 +362,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/pozioni/fango-che-obbedisce/step-06.webp",
@@ -373,7 +373,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/fango-ubbidiente.webp",
@@ -384,7 +384,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/header.webp",
@@ -395,7 +395,7 @@
       "height": 700,
       "aspect": "16:7",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/trovo-la-tua-carta/cover.webp",
@@ -406,7 +406,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/trovo-la-tua-carta/step-01.webp",
@@ -417,7 +417,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/trovo-la-tua-carta/step-02.webp",
@@ -428,7 +428,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/trovo-la-tua-carta/step-03.webp",
@@ -439,7 +439,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/trovo-la-tua-carta/step-04.webp",
@@ -450,7 +450,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/trovo-la-tua-carta/step-05.webp",
@@ -461,7 +461,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/trovo-la-tua-carta/step-06.webp",
@@ -472,7 +472,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/trovo-la-tua-carta/step-07.webp",
@@ -483,7 +483,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/carta-spia.webp",
@@ -494,7 +494,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/moneta-che-sparisce/cover.webp",
@@ -505,7 +505,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/moneta-che-sparisce/step-01.webp",
@@ -516,7 +516,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/moneta-che-sparisce/step-02.webp",
@@ -527,7 +527,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/moneta-che-sparisce/step-03.webp",
@@ -538,7 +538,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/moneta-che-sparisce/step-04.webp",
@@ -549,7 +549,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/moneta-che-sparisce/step-05.webp",
@@ -560,7 +560,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/moneta-che-sparisce/step-06.webp",
@@ -571,7 +571,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/moneta-svanita.webp",
@@ -582,7 +582,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/carta-capovolta/cover.webp",
@@ -593,7 +593,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/carta-capovolta/step-01.webp",
@@ -604,7 +604,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/carta-capovolta/step-02.webp",
@@ -615,7 +615,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/carta-capovolta/step-03.webp",
@@ -626,7 +626,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/carta-capovolta/step-04.webp",
@@ -637,7 +637,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/carta-capovolta/step-05.webp",
@@ -648,7 +648,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/carta-capovolta/step-06.webp",
@@ -659,7 +659,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/carta-capovolta.webp",
@@ -670,7 +670,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/rosse-e-nere-obbedienti/cover.webp",
@@ -681,7 +681,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/rosse-e-nere-obbedienti/step-01.webp",
@@ -692,7 +692,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/rosse-e-nere-obbedienti/step-02.webp",
@@ -703,7 +703,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/rosse-e-nere-obbedienti/step-03.webp",
@@ -714,7 +714,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/rosse-e-nere-obbedienti/step-04.webp",
@@ -725,7 +725,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/incantesimi/rosse-e-nere-obbedienti/step-05.webp",
@@ -736,7 +736,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/rosse-e-nere.webp",
@@ -747,7 +747,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/header.webp",
@@ -758,7 +758,7 @@
       "height": 700,
       "aspect": "16:7",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/diventa-un-gatto/cover.webp",
@@ -769,7 +769,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/diventa-un-gatto/step-01.webp",
@@ -780,7 +780,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/diventa-un-gatto/step-02.webp",
@@ -791,7 +791,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/diventa-un-gatto/step-03.webp",
@@ -802,7 +802,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/diventa-un-gatto/step-04.webp",
@@ -813,7 +813,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/diventa-un-gatto/step-05.webp",
@@ -824,7 +824,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/musetto-di-gatto.webp",
@@ -835,7 +835,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/diventa-un-gufo/cover.webp",
@@ -846,7 +846,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/diventa-un-gufo/step-01.webp",
@@ -857,7 +857,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/diventa-un-gufo/step-02.webp",
@@ -868,7 +868,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/diventa-un-gufo/step-03.webp",
@@ -879,7 +879,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/diventa-un-gufo/step-04.webp",
@@ -890,7 +890,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/diventa-un-gufo/step-05.webp",
@@ -901,7 +901,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/piuma-di-gufo.webp",
@@ -912,7 +912,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/cappello-da-mago/cover.webp",
@@ -923,7 +923,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/cappello-da-mago/step-01.webp",
@@ -934,7 +934,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/cappello-da-mago/step-02.webp",
@@ -945,7 +945,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/cappello-da-mago/step-03.webp",
@@ -956,7 +956,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/cappello-da-mago/step-04.webp",
@@ -967,7 +967,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/cappello-da-mago/step-05.webp",
@@ -978,7 +978,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/cappello-di-carta.webp",
@@ -989,7 +989,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/ventaglio-magico/cover.webp",
@@ -1000,7 +1000,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/ventaglio-magico/step-01.webp",
@@ -1011,7 +1011,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/ventaglio-magico/step-02.webp",
@@ -1022,7 +1022,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/ventaglio-magico/step-03.webp",
@@ -1033,7 +1033,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/ventaglio-magico/step-04.webp",
@@ -1044,7 +1044,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/trasfigurazione/ventaglio-magico/step-05.webp",
@@ -1055,7 +1055,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/ventaglio-di-stelle.webp",
@@ -1066,7 +1066,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/header.webp",
@@ -1077,7 +1077,7 @@
       "height": 700,
       "aspect": "16:7",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/fagiolo-magico/cover.webp",
@@ -1088,7 +1088,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/fagiolo-magico/step-01.webp",
@@ -1099,7 +1099,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/fagiolo-magico/step-02.webp",
@@ -1110,7 +1110,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/fagiolo-magico/step-03.webp",
@@ -1121,7 +1121,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/fagiolo-magico/step-04.webp",
@@ -1132,7 +1132,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/fagiolo-magico/step-05.webp",
@@ -1143,7 +1143,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/fagiolo-magico/step-06.webp",
@@ -1154,7 +1154,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/fagiolo-magico/step-07.webp",
@@ -1165,7 +1165,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/germoglio.webp",
@@ -1176,7 +1176,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/testa-d-erba/cover.webp",
@@ -1187,7 +1187,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/testa-d-erba/step-01.webp",
@@ -1198,7 +1198,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/testa-d-erba/step-02.webp",
@@ -1209,7 +1209,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/testa-d-erba/step-03.webp",
@@ -1220,7 +1220,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/testa-d-erba/step-04.webp",
@@ -1231,7 +1231,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/testa-d-erba/step-05.webp",
@@ -1242,7 +1242,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/testa-d-erba.webp",
@@ -1253,7 +1253,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/sedano-arcobaleno/cover.webp",
@@ -1264,7 +1264,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/sedano-arcobaleno/step-01.webp",
@@ -1275,7 +1275,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/sedano-arcobaleno/step-02.webp",
@@ -1286,7 +1286,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/sedano-arcobaleno/step-03.webp",
@@ -1297,7 +1297,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/sedano-arcobaleno/step-04.webp",
@@ -1308,7 +1308,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/sedano-arcobaleno/step-05.webp",
@@ -1319,7 +1319,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/sedano-arcobaleno.webp",
@@ -1330,7 +1330,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/erbario-magico/cover.webp",
@@ -1341,7 +1341,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/erbario-magico/step-01.webp",
@@ -1352,7 +1352,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/erbario-magico/step-02.webp",
@@ -1363,7 +1363,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/erbario-magico/step-03.webp",
@@ -1374,7 +1374,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/erbario-magico/step-04.webp",
@@ -1385,7 +1385,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/erbologia/erbario-magico/step-05.webp",
@@ -1396,7 +1396,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/foglia-d-oro.webp",
@@ -1407,7 +1407,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/header.webp",
@@ -1418,7 +1418,7 @@
       "height": 700,
       "aspect": "16:7",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/stelle-sul-soffitto/cover.webp",
@@ -1429,7 +1429,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/stelle-sul-soffitto/step-01.webp",
@@ -1440,7 +1440,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/stelle-sul-soffitto/step-02.webp",
@@ -1451,7 +1451,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/stelle-sul-soffitto/step-03.webp",
@@ -1462,7 +1462,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/stelle-sul-soffitto/step-04.webp",
@@ -1473,7 +1473,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/stelle-sul-soffitto/step-05.webp",
@@ -1484,7 +1484,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/grande-carro.webp",
@@ -1495,7 +1495,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/facce-della-luna/cover.webp",
@@ -1506,7 +1506,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/facce-della-luna/step-01.webp",
@@ -1517,7 +1517,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/facce-della-luna/step-02.webp",
@@ -1528,7 +1528,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/facce-della-luna/step-03.webp",
@@ -1539,7 +1539,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/facce-della-luna/step-04.webp",
@@ -1550,7 +1550,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/facce-della-luna/step-05.webp",
@@ -1561,7 +1561,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/falce-di-luna.webp",
@@ -1572,7 +1572,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/diario-della-luna/cover.webp",
@@ -1583,7 +1583,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/diario-della-luna/step-01.webp",
@@ -1594,7 +1594,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/diario-della-luna/step-02.webp",
@@ -1605,7 +1605,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/diario-della-luna/step-03.webp",
@@ -1616,7 +1616,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/diario-della-luna/step-04.webp",
@@ -1627,7 +1627,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/diario-della-luna/step-05.webp",
@@ -1638,7 +1638,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/luna-piena.webp",
@@ -1649,7 +1649,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/la-mia-costellazione/cover.webp",
@@ -1660,7 +1660,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/la-mia-costellazione/step-01.webp",
@@ -1671,7 +1671,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/la-mia-costellazione/step-02.webp",
@@ -1682,7 +1682,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/la-mia-costellazione/step-03.webp",
@@ -1693,7 +1693,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/la-mia-costellazione/step-04.webp",
@@ -1704,7 +1704,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/astronomia/la-mia-costellazione/step-05.webp",
@@ -1715,7 +1715,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/stella-di-cora.webp",
@@ -1726,7 +1726,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/header.webp",
@@ -1737,7 +1737,7 @@
       "height": 700,
       "aspect": "16:7",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/creatura-di-pigna/cover.webp",
@@ -1748,7 +1748,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/creatura-di-pigna/step-01.webp",
@@ -1759,7 +1759,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/creatura-di-pigna/step-02.webp",
@@ -1770,7 +1770,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/creatura-di-pigna/step-03.webp",
@@ -1781,7 +1781,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/creatura-di-pigna/step-04.webp",
@@ -1792,7 +1792,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/creatura-di-pigna/step-05.webp",
@@ -1803,7 +1803,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/creatura-di-pigna.webp",
@@ -1814,7 +1814,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/riccio-di-foglie/cover.webp",
@@ -1825,7 +1825,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/riccio-di-foglie/step-01.webp",
@@ -1836,7 +1836,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/riccio-di-foglie/step-02.webp",
@@ -1847,7 +1847,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/riccio-di-foglie/step-03.webp",
@@ -1858,7 +1858,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/riccio-di-foglie/step-04.webp",
@@ -1869,7 +1869,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/riccio-di-foglie/step-05.webp",
@@ -1880,7 +1880,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/riccio-d-autunno.webp",
@@ -1891,7 +1891,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/caccia-alle-orme/cover.webp",
@@ -1902,7 +1902,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/caccia-alle-orme/step-01.webp",
@@ -1913,7 +1913,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/caccia-alle-orme/step-02.webp",
@@ -1924,7 +1924,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/caccia-alle-orme/step-03.webp",
@@ -1935,7 +1935,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/caccia-alle-orme/step-04.webp",
@@ -1946,7 +1946,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/caccia-alle-orme/step-05.webp",
@@ -1957,7 +1957,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/orma-magica.webp",
@@ -1968,7 +1968,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/casetta-per-creature/cover.webp",
@@ -1979,7 +1979,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/casetta-per-creature/step-01.webp",
@@ -1990,7 +1990,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/casetta-per-creature/step-02.webp",
@@ -2001,7 +2001,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/casetta-per-creature/step-03.webp",
@@ -2012,7 +2012,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/casetta-per-creature/step-04.webp",
@@ -2023,7 +2023,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/creature-magiche/casetta-per-creature/step-05.webp",
@@ -2034,7 +2034,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/casetta-magica.webp",
@@ -2045,7 +2045,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/header.webp",
@@ -2056,7 +2056,7 @@
       "height": 700,
       "aspect": "16:7",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/aeroplanino-magico/cover.webp",
@@ -2067,7 +2067,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/aeroplanino-magico/step-01.webp",
@@ -2078,7 +2078,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/aeroplanino-magico/step-02.webp",
@@ -2089,7 +2089,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/aeroplanino-magico/step-03.webp",
@@ -2100,7 +2100,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/aeroplanino-magico/step-04.webp",
@@ -2111,7 +2111,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/aeroplanino-magico/step-05.webp",
@@ -2122,7 +2122,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/aeroplanino.webp",
@@ -2133,7 +2133,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/gara-di-volo/cover.webp",
@@ -2144,7 +2144,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/gara-di-volo/step-01.webp",
@@ -2155,7 +2155,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/gara-di-volo/step-02.webp",
@@ -2166,7 +2166,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/gara-di-volo/step-03.webp",
@@ -2177,7 +2177,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/gara-di-volo/step-04.webp",
@@ -2188,7 +2188,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/gara-di-volo/step-05.webp",
@@ -2199,7 +2199,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/coppa-del-volo.webp",
@@ -2210,7 +2210,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/scopa-di-carta/cover.webp",
@@ -2221,7 +2221,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/scopa-di-carta/step-01.webp",
@@ -2232,7 +2232,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/scopa-di-carta/step-02.webp",
@@ -2243,7 +2243,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/scopa-di-carta/step-03.webp",
@@ -2254,7 +2254,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/scopa-di-carta/step-04.webp",
@@ -2265,7 +2265,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/scopa-di-carta/step-05.webp",
@@ -2276,7 +2276,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/scopa-volante.webp",
@@ -2287,7 +2287,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/cerchio-volante/cover.webp",
@@ -2298,7 +2298,7 @@
       "height": 750,
       "aspect": "16:10",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/cerchio-volante/step-01.webp",
@@ -2309,7 +2309,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/cerchio-volante/step-02.webp",
@@ -2320,7 +2320,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/cerchio-volante/step-03.webp",
@@ -2331,7 +2331,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/cerchio-volante/step-04.webp",
@@ -2342,7 +2342,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/y1/volo/cerchio-volante/step-05.webp",
@@ -2353,7 +2353,7 @@
       "height": 900,
       "aspect": "4:3",
       "transparent": false,
-      "present": false
+      "present": true
     },
     {
       "path": "images/stickers/cerchio-volante.webp",
@@ -2364,7 +2364,7 @@
       "height": 512,
       "aspect": "1:1",
       "transparent": true,
-      "present": false
+      "present": true
     },
     {
       "path": "assets/icon-master.png",

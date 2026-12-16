@@ -18,3 +18,6 @@ public/icons/
 # Playwright
 test-results/
 playwright-report/
+
+# Icone generate da Codex: la build le rifà da assets/icon-master.png in public/icons/
+assets/icons/

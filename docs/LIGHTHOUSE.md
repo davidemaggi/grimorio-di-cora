@@ -30,7 +30,8 @@ finire sui motori di ricerca. Lighthouse lo conta come difetto.
 - **`label-content-name-mismatch` sull'indice.** Falso positivo che non pesa sul punteggio.
   L'iniziale miniata ("P") è nascosta ai lettori di schermo, ma Lighthouse la conta come testo
   visibile. L'etichetta ("pozioni: 2 magie fatte su 4") contiene comunque il nome della materia.
-- **Quando arriveranno le immagini** conviene rifare la misura. Sono WebP scaricate solo quando si
+- **Le immagini sono arrivate dopo questa misura** (216 WebP, 35 MB in tutto, circa 160 kB
+  l'una): conviene rifarla. Sono WebP scaricate solo quando si
   apre la loro pagina (ogni pagina monta solo le sue), messe in cache al primo uso e mai in precache.
 
 ## Come rifare la misura (≤ 10 passi)

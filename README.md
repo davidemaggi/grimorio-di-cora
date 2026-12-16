@@ -94,8 +94,10 @@ manca, l'app mostra una tavola incisa con la sua descrizione, quindi non si romp
 `IMAGES.md` contiene la guida di stile e una scheda per ogni immagine, con percorso, dimensioni,
 prompt e stato. Basta salvare il file WebP nel percorso indicato dentro `public/`.
 
-L'icona dell'app nasce da `assets/icon-master.png` (1024×1024). Ora è un segnaposto: quando arriva
-quella vera, sovrascrivi il file e fai push. Le icone vengono rigenerate a ogni build.
+L'icona dell'app nasce da `assets/icon-master.png` (1024×1024). Per cambiarla basta sovrascrivere il
+file e fare push: le icone vengono rigenerate a ogni build. In `assets/reference/` ci sono i fogli
+dei personaggi (Piumino e l'apprendista): passali a Codex insieme ai prompt, così le nuove immagini
+restano coerenti con quelle esistenti.
 
 ## Tecnologia
 
