@@ -16,7 +16,7 @@ export default defineConfig({
       injectRegister: 'auto',
       manifest: {
         name: 'Il Grimorio di Cora',
-        short_name: 'Grimorio',
+        short_name: 'Grimorio di Cora',
         description: 'Il libro di magia del Primo Anno.',
         lang: 'it',
         display: 'standalone',
