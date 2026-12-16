@@ -1,5 +1,6 @@
-// Grande pulsante 🔊 che legge il testo della pagina.
+// Grande pulsante che legge il testo della pagina (altoparlante disegnato in oro su lapislazzuli).
 import { useSpeech } from '../lib/speech'
+import { Icon } from './ornaments/Icon'
 import './ReadAloudButton.css'
 
 export function ReadAloudButton({ text }: { text: string }) {
@@ -13,7 +14,7 @@ export function ReadAloudButton({ text }: { text: string }) {
       aria-pressed={speaking}
       onClick={() => (speaking ? stop() : speak(text))}
     >
-      <span aria-hidden="true">{speaking ? '⏹' : '🔊'}</span>
+      <Icon name={speaking ? 'stop' : 'speaker'} />
     </button>
   )
 }

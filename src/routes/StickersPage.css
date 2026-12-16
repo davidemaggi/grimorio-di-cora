@@ -1,14 +1,40 @@
+.stickers-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
 .stickers-count {
-  margin-top: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
   font-weight: 700;
-  color: var(--amber);
+  color: var(--ink-soft);
 }
 
 .stickers-year,
 .stickers-subject {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 14px;
+}
+
+.stickers-year__title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.stickers-year__title::after {
+  content: '';
+  flex: 1;
+  height: 5px;
+  border-block: 1px solid var(--gold-dull);
+}
+
+.stickers-subject__title {
+  font-family: var(--font-title);
+  font-size: var(--text-body);
 }
 
 .stickers-grid {
@@ -17,7 +43,7 @@
   padding: 0;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
+  gap: 18px;
 }
 
 @media (min-width: 700px) {

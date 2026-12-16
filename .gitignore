@@ -7,3 +7,7 @@ playwright-report
 *.tsbuildinfo
 .DS_Store
 .env*
+
+# Artefatti locali di impeccable
+.impeccable/review/
+.impeccable/hook.cache.json

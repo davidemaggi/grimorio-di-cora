@@ -7,6 +7,9 @@ import { assetUrl } from '../lib/assets'
 import { useTurnPage } from '../lib/navigation'
 import { playPageTurn } from '../lib/sound'
 import { OwnerPage } from './OwnerPage'
+import { CornerOrnament } from '../components/ornaments/Illuminated'
+import { Piumino } from '../components/ornaments/Piumino'
+import { Icon } from '../components/ornaments/Icon'
 import '../components/Book.css'
 import './CoverPage.css'
 
@@ -53,28 +56,21 @@ export function CoverPage() {
         >
           <div className="cover__front">
             <div className="cover__frame">
-              <span className="cover__corner cover__corner--tl" aria-hidden="true">
-                ✦
-              </span>
-              <span className="cover__corner cover__corner--tr" aria-hidden="true">
-                ✦
-              </span>
-              <span className="cover__corner cover__corner--bl" aria-hidden="true">
-                ✦
-              </span>
-              <span className="cover__corner cover__corner--br" aria-hidden="true">
-                ✦
-              </span>
-              <div className="cover__emblem" aria-hidden="true">
-                ☾
+              <CornerOrnament className="cover__corner cover__corner--tl" />
+              <CornerOrnament className="cover__corner cover__corner--tr" />
+              <CornerOrnament className="cover__corner cover__corner--bl" />
+              <CornerOrnament className="cover__corner cover__corner--br" />
+              <div className="cover__medallion" aria-hidden="true">
+                <Piumino stamp />
               </div>
               <h1 className="cover__title">{book.config.bookTitle}</h1>
+              <span className="cover__rule" aria-hidden="true" />
               <motion.p
                 className="cover__hint kid-text"
-                animate={reduceMotion ? {} : { opacity: [0.55, 1, 0.55], scale: [1, 1.05, 1] }}
-                transition={{ duration: 1.8, repeat: Infinity }}
+                animate={reduceMotion ? {} : { opacity: [0.6, 1, 0.6] }}
+                transition={{ duration: 2.2, repeat: Infinity, ease: 'easeInOut' }}
               >
-                <span aria-hidden="true">👆</span> tocca per aprire
+                <Icon name="sparkle" /> tocca per aprire
               </motion.p>
             </div>
           </div>

@@ -2,6 +2,7 @@
 // mostra un segnaposto in stile pergamena con il testo alternativo.
 import { useState, type ReactNode } from 'react'
 import { assetUrl } from '../lib/assets'
+import { Icon } from './ornaments/Icon'
 import './MagicImage.css'
 
 interface Props {
@@ -49,9 +50,7 @@ function MagicImageInner({
         aria-label={alt}
         data-missing-image={src}
       >
-        <span className="magic-image__star" aria-hidden="true">
-          ✦
-        </span>
+        <Icon name="sparkle" className="magic-image__star" />
         {!compact && <span className="magic-image__alt">{alt}</span>}
       </div>
     )

@@ -4,6 +4,8 @@ import { BookPage } from '../components/BookPage'
 import { ReadAloudButton } from '../components/ReadAloudButton'
 import { Sticker } from '../components/Sticker'
 import { useProgress } from '../lib/progress'
+import { IlluminatedTitle } from '../components/ornaments/Illuminated'
+import { Icon } from '../components/ornaments/Icon'
 import './StickersPage.css'
 
 export function StickersPage() {
@@ -19,18 +21,20 @@ export function StickersPage() {
 
   return (
     <BookPage prev={{ to: '/index', label: 'indice' }} center={<ReadAloudButton text={readText} />}>
-      <header>
-        <h1>i miei adesivi</h1>
+      <header className="stickers-head">
+        <IlluminatedTitle text="i miei adesivi" />
         <p className="kid-text stickers-count">
-          <span aria-hidden="true">⭐</span> {earned.length} / {all.length}
+          <Icon name="star" className="gold-star gold-star--lit" /> {earned.length} / {all.length}
         </p>
       </header>
       {openYears.map((year) => (
         <section key={year.year} className="stickers-year">
-          <h2>{year.title}</h2>
+          <h2 className="stickers-year__title">{year.title}</h2>
           {year.subjects.map((s) => (
             <div key={s.id} className="stickers-subject">
-              <h3 style={{ color: s.color }}>{s.title}</h3>
+              <h3 className="stickers-subject__title" style={{ color: s.color }}>
+                {s.title}
+              </h3>
               <ul className="stickers-grid">
                 {s.exercises.map((e) => (
                   <li key={e.id}>

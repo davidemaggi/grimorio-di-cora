@@ -1,0 +1,52 @@
+{
+  "id": "scopa-di-carta",
+  "title": "la scopa di carta",
+  "subtitle": "una scopa per volare per casa!",
+  "withAdult": false,
+  "durationMin": 20,
+  "difficulty": 2,
+  "hazards": [],
+  "materials": ["tre fogli di carta", "nastro adesivo"],
+  "adultNotes": {
+    "materials": ["Fogli A4 (anche di giornale)", "Nastro adesivo o di carta"],
+    "safety": [
+      "Le strisce si strappano con le mani.",
+      "Si \"vola\" camminando, non correndo, in una stanza sgombra."
+    ],
+    "secret": "Arrotolare il foglio stretto lo rende rigido come un bastone. Le strisce strappate a mano e fermate con il nastro diventano la saggina. Il volo è gioco di finzione: la scopa serve per la gara di volo e per lo spettacolo finale."
+  },
+  "coverPrompt": "Una scopa di carta con manico arrotolato e saggina di strisce colorate, appoggiata a una parete; il gufetto mascotte ci è seduto sopra con il cappellino al vento.",
+  "steps": [
+    {
+      "text": "arrotola un foglio stretto stretto. è il manico della scopa.",
+      "imageAlt": "un foglio arrotolato stretto",
+      "imagePrompt": "Le mani di una bambina arrotolano un foglio di carta molto stretto, come un bastone."
+    },
+    {
+      "text": "ferma il manico con un pezzo di nastro adesivo.",
+      "imageAlt": "il manico fermato con il nastro",
+      "imagePrompt": "Le mani della bambina chiudono il rotolo con un pezzo di nastro adesivo."
+    },
+    {
+      "text": "strappa un altro foglio a strisce lunghe, con le mani.",
+      "imageAlt": "strisce di carta strappate",
+      "imagePrompt": "Le mani della bambina strappano un foglio in strisce lunghe; alcune strisce cadono sul tavolo."
+    },
+    {
+      "text": "avvolgi le strisce in fondo al manico. fermale con il nastro.",
+      "imageAlt": "strisce legate in fondo al manico",
+      "imagePrompt": "Le mani della bambina avvolgono le strisce intorno a un'estremità del manico e le fermano con il nastro."
+    },
+    {
+      "text": "di' la formula: volavola! cavalca la scopa e fai un giro.",
+      "imageAlt": "la bambina sulla scopa di carta",
+      "imagePrompt": "La bambina apprendista, di lato, cammina a cavallo della scopa di carta con i capelli al vento; il gufetto mascotte vola accanto."
+    }
+  ],
+  "finalMessage": "hai costruito la tua scopa magica. volavola!",
+  "sticker": {
+    "id": "scopa-volante",
+    "label": "scopa volante",
+    "prompt": "Adesivo rotondo: una scopa di carta con una scia di stelline, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

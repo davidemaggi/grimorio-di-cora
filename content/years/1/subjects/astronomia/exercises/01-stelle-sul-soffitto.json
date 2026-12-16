@@ -1,0 +1,58 @@
+{
+  "id": "stelle-sul-soffitto",
+  "title": "le stelle sul soffitto",
+  "subtitle": "una torcia e un cartoncino fanno il cielo!",
+  "withAdult": true,
+  "durationMin": 20,
+  "difficulty": 2,
+  "hazards": [],
+  "materials": ["un cartoncino scuro", "una matita", "una torcia", "una stanza buia"],
+  "adultNotes": {
+    "materials": [
+      "Cartoncino nero o blu scuro",
+      "Una matita appuntita e un panetto di plastilina o un tappetino di gommapiuma sotto il cartoncino",
+      "Una torcia",
+      "Uno schema delle costellazioni (Orsa Maggiore, Cassiopea, Orione)"
+    ],
+    "safety": [
+      "I buchi li fate voi con la punta della matita, appoggiando il cartoncino sulla plastilina.",
+      "La torcia non va puntata negli occhi di nessuno.",
+      "Prima di fare buio, togliete gli oggetti dal pavimento."
+    ],
+    "secret": "La luce della torcia passa solo dai buchi e proietta puntini luminosi sul soffitto, nella stessa disposizione delle stelle della costellazione. Più la torcia è lontana dal soffitto, più la costellazione è grande ma sfocata."
+  },
+  "coverPrompt": "Una cameretta al buio con costellazioni luminose proiettate sul soffitto; la bambina apprendista, sdraiata di spalle sul letto, tiene una torcia dietro un cartoncino forato. Il gufetto mascotte indica le stelle.",
+  "steps": [
+    {
+      "text": "scegli una costellazione. l'adulto la disegna sul cartoncino.",
+      "imageAlt": "una costellazione disegnata sul cartoncino",
+      "imagePrompt": "Un cartoncino nero con sette puntini bianchi disegnati a forma di carro; la mano della bambina li indica."
+    },
+    {
+      "text": "l'adulto fa un buco per ogni stella con la matita.",
+      "imageAlt": "buchi nel cartoncino",
+      "imagePrompt": "Una mano adulta preme la punta di una matita nel cartoncino appoggiato su un panetto di plastilina; la bambina guarda."
+    },
+    {
+      "text": "spegni la luce della stanza. tieni la torcia dietro al cartoncino.",
+      "imageAlt": "la torcia dietro il cartoncino al buio",
+      "imagePrompt": "Stanza buia: la bambina, di spalle, tiene una torcia dietro il cartoncino forato puntato verso il soffitto."
+    },
+    {
+      "text": "premi il bottone della torcia. stellarium! le stelle sul soffitto!",
+      "imageAlt": "stelle proiettate sul soffitto",
+      "imagePrompt": "Il soffitto della cameretta pieno di puntini luminosi a forma di carro; la bambina e il gufetto mascotte guardano in su a bocca aperta."
+    },
+    {
+      "text": "questa è l'orsa maggiore. sembra un carro con il manico!",
+      "imageAlt": "il grande carro sul soffitto",
+      "imagePrompt": "Le sette stelle dell'Orsa Maggiore brillano sul soffitto collegate da una sottile linea dorata a forma di carro."
+    }
+  ],
+  "finalMessage": "hai portato le stelle in camera tua!",
+  "sticker": {
+    "id": "grande-carro",
+    "label": "grande carro",
+    "prompt": "Adesivo rotondo: le sette stelle dorate del Grande Carro su un cielo blu notte, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

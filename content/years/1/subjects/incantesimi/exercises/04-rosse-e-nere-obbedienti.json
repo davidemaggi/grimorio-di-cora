@@ -1,0 +1,51 @@
+{
+  "id": "rosse-e-nere-obbedienti",
+  "title": "rosse e nere obbedienti",
+  "subtitle": "una carta rossa non si nasconde tra le nere!",
+  "withAdult": false,
+  "durationMin": 10,
+  "difficulty": 1,
+  "hazards": [],
+  "materials": ["un mazzo di carte da gioco", "un amico o un adulto che sceglie"],
+  "adultNotes": {
+    "materials": ["Un mazzo di carte francesi (cuori e quadri rossi, picche e fiori nere)"],
+    "safety": [
+      "Nessun rischio. Aiutatela a dividere le carte rosse dalle nere prima dello spettacolo."
+    ],
+    "secret": "Il mazzo è preparato: tutte le rosse sopra, tutte le nere sotto. Lo spettatore sceglie dalla parte rossa e rimette la carta nella parte nera. Lei deve solo cercare l'unica carta rossa in mezzo alle nere."
+  },
+  "coverPrompt": "Due mucchietti di carte, uno rosso e uno nero, con una carta rossa che salta fuori dal mucchio nero come un pesce. Il gufetto mascotte la indica ridendo.",
+  "steps": [
+    {
+      "text": "prima della magia dividi le carte: rosse sopra, nere sotto.",
+      "imageAlt": "carte rosse e nere divise in due",
+      "imagePrompt": "Le mani di una bambina separano le carte rosse da quelle nere in due mucchietti, poi li impilano."
+    },
+    {
+      "text": "apri a ventaglio le carte di sopra. l'amico ne prende una.",
+      "imageAlt": "un amico prende una carta rossa",
+      "imagePrompt": "Le mani della bambina aprono a ventaglio la metà superiore del mazzo; una mano adulta prende una carta."
+    },
+    {
+      "text": "apri ora le carte di sotto. l'amico ci infila la sua carta.",
+      "imageAlt": "una carta infilata tra le altre",
+      "imagePrompt": "La bambina apre a ventaglio la parte bassa del mazzo; la mano adulta ci infila la sua carta coperta."
+    },
+    {
+      "text": "guarda le carte, ma non farle vedere. l'unica rossa tra le nere è la sua!",
+      "imageAlt": "una carta rossa tra le nere",
+      "imagePrompt": "La bambina, di lato, guarda le carte vicino al petto: tra tante carte nere ne spunta una rossa che brilla."
+    },
+    {
+      "text": "di' sbrilluccicus! e mostra la carta.",
+      "imageAlt": "la bambina mostra la carta rossa",
+      "imagePrompt": "La bambina apprendista solleva una carta rossa con aria trionfante; il gufetto mascotte applaude e perde il cappellino."
+    }
+  ],
+  "finalMessage": "le carte ti obbediscono. sei una vera maga!",
+  "sticker": {
+    "id": "rosse-e-nere",
+    "label": "rosse e nere",
+    "prompt": "Adesivo rotondo: due carte incrociate, una con un cuore rosso e una con una picca nera, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

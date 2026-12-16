@@ -1,13 +1,14 @@
-/* Il libro: pelle intorno, pagine di pergamena, girata 3D. Mobile first. */
+/* Il libro: banco scuro intorno, fogli di vello, girata 3D. Mobile first. */
 .book {
   position: fixed;
   inset: 0;
   display: grid;
   place-items: center;
-  padding: calc(var(--safe-top) + 6px) calc(var(--safe-right) + 6px) calc(var(--safe-bottom) + 6px)
+  padding: calc(var(--safe-top) + 6px) calc(var(--safe-right) + 8px) calc(var(--safe-bottom) + 6px)
     calc(var(--safe-left) + 6px);
   background:
-    radial-gradient(ellipse at 50% 30%, rgb(255 200 120 / 0.12), transparent 70%), var(--leather);
+    radial-gradient(ellipse at 50% 35%, rgb(255 190 110 / 0.16), transparent 65%),
+    radial-gradient(ellipse at 50% 120%, rgb(0 0 0 / 0.6), transparent 60%), var(--desk);
   overflow: hidden;
 }
 
@@ -33,35 +34,33 @@
   inset: 0;
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
-  border-radius: 4px 16px 16px 4px;
+  border-radius: 3px 10px 10px 3px;
   overflow: hidden;
-}
-
-.leaf__front {
-  background: var(--parchment-image, none), var(--parchment-gradient);
+  background: var(--parchment-image, none), var(--vellum-surface);
   background-size:
     512px auto,
+    220px 220px,
     100% 100%,
     100% 100%,
     100% 100%,
     100% 100%;
-  /* Costa del libro a sinistra e bordo delle pagine a destra. */
+}
+
+.leaf__front {
+  /* Costa del libro a sinistra, spessore delle pagine a destra. */
   box-shadow:
-    inset 18px 0 22px -14px rgb(60 30 10 / 0.55),
-    inset -3px 0 0 rgb(255 255 255 / 0.35),
-    0 10px 30px rgb(0 0 0 / 0.45);
+    inset 22px 0 26px -16px rgb(70 35 10 / 0.6),
+    inset -2px 0 0 rgb(255 250 230 / 0.5),
+    1px 0 0 #dcc58f,
+    2px 1px 0 #b99f68,
+    3px 1px 0 #e0cb98,
+    4px 2px 0 #b0955f,
+    0 12px 34px rgb(0 0 0 / 0.55);
 }
 
 .leaf__back {
   transform: rotateY(180deg);
   pointer-events: none;
-  background: var(--parchment-image, none), var(--parchment-gradient);
-  background-size:
-    512px auto,
-    100% 100%,
-    100% 100%,
-    100% 100%,
-    100% 100%;
   filter: saturate(0.8) brightness(0.93);
 }
 
@@ -84,10 +83,10 @@
   opacity: var(--dim, 0);
 }
 
-/* Tablet: margine di pelle più generoso, pagina più grande. */
+/* Tablet: più banco intorno, foglio più grande. */
 @media (min-width: 768px) {
   .book {
-    padding: calc(var(--safe-top) + 20px) calc(var(--safe-right) + 24px)
+    padding: calc(var(--safe-top) + 20px) calc(var(--safe-right) + 28px)
       calc(var(--safe-bottom) + 20px) calc(var(--safe-left) + 24px);
   }
 }

@@ -1,0 +1,53 @@
+{
+  "id": "la-mia-costellazione",
+  "title": "la mia costellazione",
+  "subtitle": "inventa stelle con il tuo nome!",
+  "withAdult": false,
+  "durationMin": 15,
+  "difficulty": 1,
+  "hazards": [],
+  "materials": ["un foglio nero o blu scuro", "stelline adesive", "un gessetto bianco"],
+  "adultNotes": {
+    "materials": [
+      "Cartoncino scuro",
+      "Stelline adesive (o un pennarello argento)",
+      "Gessetto o matita bianca"
+    ],
+    "safety": ["Nessun rischio. Chiedetele la storia della costellazione: è la parte più bella."],
+    "secret": "Le costellazioni sono figure inventate dagli uomini unendo stelle vicine nel cielo, e ogni popolo ha raccontato storie diverse. Inventarne una è esattamente quello che facevano gli antichi astronomi."
+  },
+  "coverPrompt": "Un cartoncino blu notte con stelline argentate unite da linee di gesso a formare un gatto con le ali. Il gufetto mascotte aggiunge l'ultima stellina.",
+  "steps": [
+    {
+      "text": "prendi il foglio scuro. è il tuo cielo di notte.",
+      "imageAlt": "un foglio scuro sul tavolo",
+      "imagePrompt": "Vista dall'alto: le mani di una bambina appoggiano un cartoncino blu notte su un tavolo di legno."
+    },
+    {
+      "text": "attacca sette stelline adesive dove vuoi.",
+      "imageAlt": "stelline attaccate sul foglio",
+      "imagePrompt": "Le dita della bambina attaccano stelline argentate sparse sul cartoncino."
+    },
+    {
+      "text": "unisci le stelle con il gessetto. che forma vedi?",
+      "imageAlt": "linee che uniscono le stelle",
+      "imagePrompt": "La mano della bambina traccia con il gessetto linee bianche tra le stelline; prende forma un animale buffo."
+    },
+    {
+      "text": "dai un nome alla tua costellazione. per esempio: il gatto volante.",
+      "imageAlt": "una costellazione a forma di gatto",
+      "imagePrompt": "La costellazione finita a forma di gatto con le ali; il gufetto mascotte la guarda con un cannocchiale."
+    },
+    {
+      "text": "stellarium! racconta all'adulto la storia della tua costellazione.",
+      "imageAlt": "la bambina racconta una storia",
+      "imagePrompt": "La bambina apprendista, di lato, mostra il cartoncino a un adulto e racconta gesticolando; scintille dorate."
+    }
+  ],
+  "finalMessage": "nel cielo ora c'è una costellazione tutta tua!",
+  "sticker": {
+    "id": "stella-di-cora",
+    "label": "la mia stella",
+    "prompt": "Adesivo rotondo: una stella dorata a cinque punte con una scia, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

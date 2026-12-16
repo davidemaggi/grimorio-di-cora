@@ -1,0 +1,62 @@
+{
+  "id": "trovo-la-tua-carta",
+  "title": "trovo la tua carta",
+  "subtitle": "una carta spia ti dice tutto!",
+  "withAdult": false,
+  "durationMin": 15,
+  "difficulty": 2,
+  "hazards": [],
+  "materials": ["un mazzo di carte da gioco", "un amico o un adulto che sceglie"],
+  "adultNotes": {
+    "materials": ["Un mazzo di carte qualsiasi (anche carte napoletane)"],
+    "safety": [
+      "Nessun rischio: aiutatela solo a ricordare la carta spia le prime volte.",
+      "Fatele provare il trucco con voi prima di mostrarlo agli altri."
+    ],
+    "secret": "È il trucco della carta chiave. Lei guarda di nascosto l'ultima carta del mazzo (la carta spia). Lo spettatore mette la sua carta in cima; quando lei taglia il mazzo (metà di sotto sopra), la carta spia finisce esattamente sopra quella dello spettatore. Girando le carte una a una, la carta subito dopo la spia è quella scelta."
+  },
+  "coverPrompt": "Carte da gioco aperte a ventaglio su un panno di velluto bordeaux; una carta brilla di luce dorata. Il gufetto mascotte, con una lente d'ingrandimento, la indica con l'ala.",
+  "steps": [
+    {
+      "text": "mescola il mazzo. poi guarda di nascosto l'ultima carta in fondo.",
+      "imageAlt": "una bambina sbircia la carta in fondo al mazzo",
+      "imagePrompt": "Le mani di una bambina tengono un mazzo di carte coperto e lo inclinano appena per sbirciare la carta in fondo. Il gufetto mascotte si copre il becco con l'ala per non dire nulla."
+    },
+    {
+      "text": "quella è la tua carta spia. ricordala bene e non dirla a nessuno.",
+      "imageAlt": "la carta spia brilla di luce",
+      "imagePrompt": "Primo piano di una carta da gioco in fondo al mazzo che brilla di una luce dorata segreta."
+    },
+    {
+      "text": "apri le carte a ventaglio. l'amico ne sceglie una e la guarda.",
+      "imageAlt": "un amico sceglie una carta dal ventaglio",
+      "imagePrompt": "Le mani della bambina aprono le carte a ventaglio; una mano adulta ne sfila una."
+    },
+    {
+      "text": "l'amico mette la sua carta sopra il mazzo.",
+      "imageAlt": "una carta appoggiata sopra il mazzo",
+      "imagePrompt": "Una mano adulta appoggia una carta coperta in cima al mazzo tenuto dalla bambina."
+    },
+    {
+      "text": "prendi la metà di sotto del mazzo. mettila sopra.",
+      "imageAlt": "la bambina taglia il mazzo",
+      "imagePrompt": "Le mani della bambina sollevano la metà inferiore del mazzo e la mettono sopra l'altra metà."
+    },
+    {
+      "text": "gira le carte una alla volta. la carta dopo la spia è quella dell'amico!",
+      "imageAlt": "carte girate in fila sul tavolo",
+      "imagePrompt": "Carte scoperte in fila sul panno; la bambina indica la carta subito dopo quella che brilla. Il gufetto mascotte strizza l'ala complice."
+    },
+    {
+      "text": "di' la formula: sbrilluccicus! e mostra la carta.",
+      "imageAlt": "la bambina mostra la carta trovata",
+      "imagePrompt": "La bambina apprendista, vista di lato, solleva trionfante una carta; scintille dorate tutto intorno."
+    }
+  ],
+  "finalMessage": "hai trovato la carta segreta. sei una vera prestigiatrice!",
+  "sticker": {
+    "id": "carta-spia",
+    "label": "carta spia",
+    "prompt": "Adesivo rotondo: una carta da gioco con una piccola lente d'ingrandimento dorata sopra, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Scegli il mondo visivo del Grimorio",
+  "question": "Il sorteggio ha assegnato l'Atlante celeste. Tienilo, prendi l'alternativa o rifai il sorteggio.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "Atlante celeste",
+      "kicker": "THE ROLL",
+      "lineage": "atlanti stellari incisi del Seicento, astrolabi d'ottone, rilegature in tela con impressioni in oro",
+      "thesis": "Ogni magia è una stella: il libro di Cora è un atlante del cielo che lei accende una stella alla volta.",
+      "palette": ["#1c0b12", "#5b1a1a", "#2f4a2c", "#d9a441", "#f3e6c4"],
+      "materials": ["tela da rilegatura bordeaux-notte con impressioni in oro", "tavole di pergamena con cornici incise", "linee di costellazione"],
+      "viewport": "Telefono verticale: il cielo scuro avvolge la pagina; l'indice è una carta celeste dove ogni materia è una costellazione e ogni magia fatta è una stella accesa d'oro.",
+      "risk": "Se l'oro e le linee sono timidi diventa un tema scuro qualsiasi con le stelline.",
+      "raised": [
+        {"from": "clay-ceramics-fracture-raku-smoke-flash", "raise": "L'oro acceso è riservato a ciò che è vivo o conquistato (pagina attiva, stella guadagnata); tutto il resto è oro spento inciso."},
+        {"from": "architecture-places-azulejo-station-hall", "raise": "Un'immagine mancante è una tavola incisa che aspetta il pittore, non un rettangolo vuoto."},
+        {"from": "posters-covers-sleeves-wpa-park-poster", "raise": "Ogni pagina-passo: una scena sopra, una sola frase-comando nella fascia sotto."},
+        {"from": "scientific-notation-particle-detector-event-display", "raise": "Gli anelli concentrici dell'astrolabio sono la legge compositiva dell'indice e del sigillo."}
+      ]
+    },
+    {
+      "id": "model-pick",
+      "kind": "pick",
+      "label": "Bestiario miniato",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "codici miniati medievali e bestiari",
+      "thesis": "Il Grimorio come codice miniato: capilettera in foglia d'oro, creature nei margini, lapislazzuli e vermiglio.",
+      "palette": ["#f1e2bd", "#7a1f1f", "#1f3a5f", "#c9952c", "#2f4a2c"],
+      "materials": ["vello", "foglia d'oro", "inchiostro ferrogallico"],
+      "viewport": "Una pagina miniata con un enorme capolettera d'oro e Piumino che sbuca dal margine.",
+      "risk": "È la direzione più vicina a ciò che fanno tutti per un libro magico: pergamena e serif.",
+      "wireframe": {"cols": 6, "rows": 10, "regions": [{"label": "capolettera", "x": 0, "y": 0, "w": 3, "h": 3, "accent": true}, {"label": "titolo", "x": 3, "y": 0, "w": 3, "h": 2}, {"label": "miniatura", "x": 0, "y": 3, "w": 6, "h": 4}, {"label": "testo", "x": 0, "y": 7, "w": 6, "h": 2}, {"label": "frecce", "x": 0, "y": 9, "w": 6, "h": 1}]}
+    },
+    {"id": "challenger-raku", "kind": "challenger", "catalogId": "clay-ceramics-fracture-raku-smoke-flash", "label": "Raku fumo e brace", "verdict": "declined", "lineage": "ceramica raku", "thesis": "Vasi arroventati nel fumo.", "palette": ["#111", "#d9d6cf", "#e5641e"], "materials": ["argilla carbonizzata", "smalto craquelé"], "viewport": "Vaso incandescente su nero.", "risk": "Estraneo a una bambina di 6 anni.", "case": "Si fonde male: nessuna identificazione per Cora.", "kept": "Colore acceso riservato solo a ciò che è attivo."},
+    {"id": "challenger-azulejo", "kind": "challenger", "catalogId": "architecture-places-azulejo-station-hall", "label": "Azulejos", "verdict": "declined", "lineage": "pannelli di piastrelle dipinte", "thesis": "La storia come pannelli in sequenza.", "palette": ["#1d3f8f", "#f7f5ef", "#d9a72b"], "materials": ["maiolica", "fughe"], "viewport": "Pannello narrativo incorniciato.", "risk": "Il blu cobalto tradisce la palette fissata.", "case": "Pannelli in ordine = passi, ma palette e mondo non sono di Cora.", "kept": "Immagine mancante come tavola che aspetta il pittore."},
+    {"id": "challenger-wpa", "kind": "challenger", "catalogId": "posters-covers-sleeves-wpa-park-poster", "label": "Manifesto dei parchi", "verdict": "declined", "lineage": "manifesti serigrafici anni '30", "thesis": "Un paesaggio a piani e un comando in maiuscolo.", "palette": ["#2a7c7c", "#2f4a2c", "#c98b2b", "#efe4c8"], "materials": ["serigrafia a 4 colori"], "viewport": "Scena a piani con fascia-didascalia.", "risk": "Da poster, non da libro.", "case": "Chiaro ma non magico.", "kept": "Una scena sopra, un solo comando sotto."},
+    {"id": "challenger-googie", "kind": "challenger", "catalogId": "design-canon-googie-starburst-diner", "label": "Insegna Googie", "verdict": "declined", "lineage": "diner anni '50", "thesis": "Starburst e orbite atomiche.", "palette": ["#3cc4c0", "#f07b5e", "#2b2b2b"], "materials": ["laminato", "cromo"], "viewport": "Insegna a stella.", "risk": "Fuori mondo.", "case": "Perde su entrambi gli assi.", "kept": "Una sola linea che guida l'occhio."},
+    {"id": "challenger-detector", "kind": "challenger", "catalogId": "scientific-notation-particle-detector-event-display", "label": "Rivelatore di particelle", "verdict": "declined", "lineage": "event display del CERN", "thesis": "Tracce da un'unica collisione.", "palette": ["#05070c", "#4a6a8a", "#f2d23c", "#d33"], "materials": ["vuoto", "anelli di rivelatore"], "viewport": "Sezione ad anelli.", "risk": "Troppo tecnico.", "case": "Perde su entrambi gli assi.", "kept": "Anelli concentrici come legge compositiva."},
+    {"id": "challenger-ansi", "kind": "challenger", "catalogId": "medium-native-ansi-bbs-nightboard", "label": "BBS ANSI", "verdict": "declined", "lineage": "bacheche dial-up", "thesis": "Arte a blocchi di testo.", "palette": ["#000", "#0ff", "#f0f"], "materials": ["glifi CP437"], "viewport": "Schermata ANSI.", "risk": "Incomprensibile per Cora.", "case": "Perde su entrambi gli assi.", "kept": "Le novità come eventi rari e preziosi."}
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "buildPath": {"value": "code"},
+  "canon": true,
+  "canonCard": {"kind": "canon", "label": "Lo standard della categoria", "thesis": "Un libro di pergamena color crema con titoli serif, fatto con cura.", "palette": ["#f3e6c4", "#4a2416", "#b8892b"], "materials": ["pergamena", "cuoio"], "viewport": "La pagina di libro che ci si aspetta, eseguita bene.", "risk": "Uguale a ogni app 'libro magico'."},
+  "steer": true
+}

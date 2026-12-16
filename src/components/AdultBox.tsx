@@ -1,12 +1,18 @@
 // Riquadro "PER L'ADULTO": l'unico posto dove è ammesso testo più piccolo e non maiuscolo.
+// Ha l'aspetto di una glossa a margine del codice: cornice sottile e chiave d'oro.
 import type { ExerciseData } from '../content/schema'
+import { Icon } from './ornaments/Icon'
 import './AdultBox.css'
 
 export function AdultBox({ notes }: { notes: ExerciseData['adultNotes'] }) {
   return (
     <details className="adult-box">
       <summary className="adult-box__summary kid-text">
-        <span aria-hidden="true">🔑</span> per l’adulto
+        <span className="adult-box__key">
+          <Icon name="key" />
+        </span>
+        per l’adulto
+        <Icon name="chevronDown" className="adult-box__chevron" />
       </summary>
       <div className="adult-box__body">
         <h4>Materiali</h4>

@@ -1,0 +1,64 @@
+{
+  "id": "diventa-un-gufo",
+  "title": "diventa un gufo",
+  "subtitle": "piume sulla fronte, come piumino!",
+  "withAdult": true,
+  "durationMin": 20,
+  "difficulty": 2,
+  "hazards": ["facePaint"],
+  "materials": [
+    "trucchi per il viso per bambini",
+    "un pennello morbido",
+    "uno specchio",
+    "salviette per pulire"
+  ],
+  "adultNotes": {
+    "materials": [
+      "Colori per il viso per bambini, a base d'acqua: marrone, bianco, arancione",
+      "Un pennello morbido sottile",
+      "Salviette per bambini"
+    ],
+    "safety": [
+      "Il giorno prima fate una prova su un piccolo punto della pelle (interno del polso): se compare rossore, non usate quel prodotto.",
+      "Usate solo trucchi e cosmetici per bambini, a base d'acqua, con data di scadenza valida.",
+      "Restate lontani da occhi e labbra: dipingete solo dove indicato.",
+      "Alla fine struccate con acqua tiepida e sapone delicato o salviette per bambini.",
+      "Per il gufo dipingete solo fronte e guance: niente intorno agli occhi."
+    ],
+    "secret": "Le piume sono semplici \"v\" ripetute: dalla fronte verso le guance, come tegole. Il becco piccolo sul naso completa il gufo."
+  },
+  "coverPrompt": "Una bambina vista di lato con piume marroni e bianche dipinte su fronte e guance e un piccolo becco arancione sul naso; accanto il gufetto mascotte, uguale a lei, con il cappellino a punta.",
+  "steps": [
+    {
+      "text": "siediti davanti allo specchio. stai ferma come un gufo sul ramo.",
+      "imageAlt": "una bambina seduta allo specchio",
+      "imagePrompt": "Una bambina, vista di spalle, è seduta composta davanti a uno specchio. Il gufetto mascotte è appollaiato sulla cornice."
+    },
+    {
+      "text": "l'adulto dipinge piume marroni sulla fronte.",
+      "imageAlt": "piume dipinte sulla fronte",
+      "imagePrompt": "Una mano adulta con un pennello dipinge piccole \"v\" marroni sulla fronte della bambina, vista di profilo."
+    },
+    {
+      "text": "poi tante piume sulle guance, una sotto l'altra.",
+      "imageAlt": "piume dipinte sulle guance",
+      "imagePrompt": "Profilo della bambina: il pennello dipinge piume marroni e bianche sulla guancia, una sotto l'altra come tegole."
+    },
+    {
+      "text": "un piccolo becco arancione sulla punta del naso.",
+      "imageAlt": "un becco arancione sul naso",
+      "imagePrompt": "Primo piano di profilo: un pennello colora un piccolo triangolo arancione sulla punta del naso della bambina."
+    },
+    {
+      "text": "di' la formula: miaoformis! gira piano la testa e fai uh uh!",
+      "imageAlt": "la bambina gira la testa come un gufo",
+      "imagePrompt": "La bambina apprendista, di lato, gira la testa come un gufo; il gufetto mascotte fa lo stesso. Scintille dorate."
+    }
+  ],
+  "finalMessage": "ora sei un gufo, proprio come piumino!",
+  "sticker": {
+    "id": "piuma-di-gufo",
+    "label": "piuma di gufo",
+    "prompt": "Adesivo rotondo: il gufetto mascotte tondo con il cappellino a punta e una piuma dorata, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

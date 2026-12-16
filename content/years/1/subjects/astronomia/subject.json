@@ -1,0 +1,9 @@
+{
+  "id": "astronomia",
+  "title": "astronomia",
+  "spell": "stellarium!",
+  "description": "stelle sul soffitto, la luna che cambia faccia e costellazioni tutte tue.",
+  "order": 5,
+  "color": "#1f2a4d",
+  "headerPrompt": "Una cameretta al buio con costellazioni proiettate sul soffitto da una torcia dietro un cartoncino forato. La bambina apprendista, sdraiata di spalle, indica le stelle; il gufetto mascotte guarda in su con il cappellino storto."
+}

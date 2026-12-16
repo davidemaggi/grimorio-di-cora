@@ -14,6 +14,9 @@ import { markCompleted, toggleDiaryDay, useProgress } from '../lib/progress'
 import { useTurnPage } from '../lib/navigation'
 import { playChime } from '../lib/sound'
 import { interactiveRegistry } from '../interactive/registry'
+import { Icon } from '../components/ornaments/Icon'
+import { IlluminatedTitle, Fleuron } from '../components/ornaments/Illuminated'
+import { Piumino } from '../components/ornaments/Piumino'
 import './ExercisePage.css'
 
 export function ExercisePage() {
@@ -90,14 +93,20 @@ function ExercisePageBody({ exercise, page, next, subjectPage }: BodyProps) {
     case 'opening':
       return (
         <div className="ex-opening">
-          <h1>{exercise.title}</h1>
+          <IlluminatedTitle text={exercise.title} />
           <p className="kid-text ex-subtitle">{exercise.subtitle}</p>
-          <MagicImage src={exercise.coverImage} alt={exercise.title} ratio="16 / 10" />
+          <MagicImage
+            src={exercise.coverImage}
+            alt={exercise.title}
+            ratio="16 / 10"
+            className="miniature"
+          />
           <ExerciseMeta
             withAdult={exercise.withAdult}
             difficulty={exercise.difficulty}
             durationMin={exercise.durationMin}
           />
+          <Fleuron />
           <h2 className="ex-materials-title">ti serve:</h2>
           <ul className="ex-materials kid-text">
             {exercise.materials.map((m) => (
@@ -106,7 +115,7 @@ function ExercisePageBody({ exercise, page, next, subjectPage }: BodyProps) {
           </ul>
           <AdultBox notes={exercise.adultNotes} />
           <button type="button" className="big-button ex-start" onClick={() => turn(next.to)}>
-            <span aria-hidden="true">✨</span> iniziamo!
+            <Icon name="sparkle" /> iniziamo!
           </button>
         </div>
       )
@@ -135,11 +144,16 @@ function StepBody({ exercise, step }: { exercise: Exercise; step: Exercise['step
   const doneToday = step.day !== undefined && !!progress.diary[exercise.key]?.[step.day]
   return (
     <div className="ex-step">
-      <MagicImage src={step.image} alt={step.imageAlt} ratio="4 / 3" className="ex-step__image" />
+      <MagicImage
+        src={step.image}
+        alt={step.imageAlt}
+        ratio="4 / 3"
+        className="ex-step__image miniature"
+      />
       <div className="ex-step__text">
         {step.day !== undefined && (
           <p className="ex-day kid-text">
-            <span aria-hidden="true">📅</span> giorno {step.day}
+            <Icon name="calendar" /> giorno {step.day}
           </p>
         )}
         <p className="kid-text ex-step__sentence">{step.text}</p>
@@ -150,7 +164,10 @@ function StepBody({ exercise, step }: { exercise: Exercise; step: Exercise['step
             aria-pressed={doneToday}
             onClick={() => toggleDiaryDay(exercise.key, step.day!)}
           >
-            <span aria-hidden="true">{doneToday ? '✅' : '⬜'}</span> fatto!
+            <span className={`ex-diary__box ${doneToday ? 'ex-diary__box--on' : ''}`}>
+              {doneToday && <Icon name="check" />}
+            </span>
+            oggi fatto!
           </button>
         )}
       </div>
@@ -168,33 +185,38 @@ function DoneBody({ exercise, subjectPage }: { exercise: Exercise; subjectPage: 
 
   return (
     <div className="ex-done">
-      <motion.h1
-        initial={{ scale: reduceMotion ? 1 : 0.6, opacity: 0 }}
-        animate={{ scale: 1, opacity: 1 }}
-        transition={{ type: 'spring', stiffness: 200, damping: 12, delay: 0.4 }}
-      >
-        magia riuscita!
-      </motion.h1>
-      <motion.div
-        className="ex-done__sticker"
-        initial={{ scale: reduceMotion ? 1 : 0, rotate: reduceMotion ? 0 : -200 }}
-        animate={{ scale: 1, rotate: -6 }}
-        transition={{ type: 'spring', stiffness: 150, damping: 11, delay: 0.9 }}
-      >
-        <Sticker exercise={exercise} />
+      <div className="ex-done__head">
+        <IlluminatedTitle text="magia riuscita!" size="hero" />
+        <Piumino pose="cheer" className="ex-done__owl" />
+      </div>
+      <div className="ex-done__stage">
+        {/* L'adesivo cade dall'alto e si "timbra" sulla pagina, come un sigillo. */}
+        <motion.div
+          className="ex-done__sticker"
+          initial={reduceMotion ? { opacity: 0 } : { scale: 1.9, opacity: 0, rotate: -18, y: -40 }}
+          animate={{ scale: 1, opacity: 1, rotate: -6, y: 0 }}
+          transition={
+            reduceMotion
+              ? { duration: 0.4, delay: 0.5 }
+              : { duration: 0.42, delay: 0.8, ease: [0.5, 0, 0.75, 0] }
+          }
+        >
+          <Sticker exercise={exercise} />
+        </motion.div>
+        {!reduceMotion && <StampRing />}
         {!reduceMotion && <Sparkles />}
-      </motion.div>
+      </div>
       <p className="kid-text ex-done__message">{exercise.finalMessage}</p>
       <div className="ex-done__actions">
         <button type="button" className="big-button" onClick={() => turn('/stickers')}>
-          <span aria-hidden="true">⭐</span> i miei adesivi
+          <Icon name="star" /> i miei adesivi
         </button>
         <button
           type="button"
           className="big-button big-button--ghost"
           onClick={() => turn(subjectPage)}
         >
-          <span aria-hidden="true">📖</span> altre magie
+          <Icon name="book" /> altre magie
         </button>
       </div>
     </div>
@@ -204,25 +226,39 @@ function DoneBody({ exercise, subjectPage }: { exercise: Exercise; subjectPage: 
 function Sparkles() {
   return (
     <div className="sparkles" aria-hidden="true">
-      {Array.from({ length: 10 }, (_, i) => {
-        const angle = (i / 10) * Math.PI * 2
+      {Array.from({ length: 12 }, (_, i) => {
+        const angle = (i / 12) * Math.PI * 2
+        const dist = i % 2 === 0 ? 170 : 120
         return (
           <motion.span
             key={i}
             className="sparkle"
             initial={{ x: 0, y: 0, opacity: 0, scale: 0.4 }}
             animate={{
-              x: Math.cos(angle) * 150,
-              y: Math.sin(angle) * 150,
+              x: Math.cos(angle) * dist,
+              y: Math.sin(angle) * dist,
               opacity: [0, 1, 0],
               scale: [0.4, 1.2, 0.6],
             }}
-            transition={{ delay: 1.2, duration: 1.2, ease: 'easeOut' }}
+            transition={{ delay: 1.22, duration: 1.1, ease: 'easeOut' }}
           >
-            ✦
+            <Icon name="sparkle" />
           </motion.span>
         )
       })}
     </div>
+  )
+}
+
+// Anello di polvere d'oro che si allarga quando l'adesivo tocca la pagina.
+function StampRing() {
+  return (
+    <motion.span
+      className="stamp-ring"
+      aria-hidden="true"
+      initial={{ scale: 0.7, opacity: 0 }}
+      animate={{ scale: [0.7, 1.35], opacity: [0, 0.9, 0] }}
+      transition={{ delay: 1.2, duration: 0.7, ease: 'easeOut' }}
+    />
   )
 }

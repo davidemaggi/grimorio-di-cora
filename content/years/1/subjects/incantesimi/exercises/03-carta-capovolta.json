@@ -1,0 +1,56 @@
+{
+  "id": "carta-capovolta",
+  "title": "la carta capovolta",
+  "subtitle": "la carta dell'amico si gira da sola!",
+  "withAdult": false,
+  "durationMin": 15,
+  "difficulty": 3,
+  "hazards": [],
+  "materials": ["un mazzo di carte da gioco", "un amico o un adulto che sceglie"],
+  "adultNotes": {
+    "materials": ["Un mazzo di carte"],
+    "safety": [
+      "Nessun rischio. È il trucco più difficile: provatelo insieme più volte, lentamente."
+    ],
+    "secret": "Prima di iniziare lei gira a faccia in su l'ultima carta del mazzo. Mentre lo spettatore guarda la carta scelta, lei capovolge di nascosto tutto il mazzo: ora sembra coperto solo grazie a quella carta girata, ma sotto è tutto scoperto. La carta dello spettatore, rimessa coperta, è l'unica al contrario. Dietro la schiena lei raddrizza la carta di sopra: aprendo il mazzo, solo la carta dello spettatore è capovolta."
+  },
+  "coverPrompt": "Un ventaglio di carte coperte con un'unica carta scoperta al centro che brilla d'oro. Il gufetto mascotte è a testa in giù appeso a un ramo, come la carta.",
+  "steps": [
+    {
+      "text": "prima della magia gira a faccia in su l'ultima carta in fondo.",
+      "imageAlt": "la carta in fondo girata al contrario",
+      "imagePrompt": "Le mani della bambina, di nascosto sotto il tavolo, girano a faccia in su l'ultima carta del mazzo."
+    },
+    {
+      "text": "apri solo le carte di sopra. l'amico ne sceglie una e la guarda.",
+      "imageAlt": "un amico sceglie una carta",
+      "imagePrompt": "Le mani della bambina aprono a ventaglio la parte alta del mazzo; una mano adulta sfila una carta."
+    },
+    {
+      "text": "mentre l'amico guarda la carta, gira tutto il mazzo di nascosto.",
+      "imageAlt": "la bambina capovolge il mazzo",
+      "imagePrompt": "Le mani della bambina capovolgono il mazzo sotto il bordo del tavolo, mentre di fronte qualcuno guarda la sua carta."
+    },
+    {
+      "text": "l'amico rimette la sua carta nel mazzo, a faccia in giù.",
+      "imageAlt": "una carta infilata nel mazzo",
+      "imagePrompt": "Una mano adulta infila una carta coperta nel mezzo del mazzo tenuto dalla bambina."
+    },
+    {
+      "text": "metti il mazzo dietro la schiena. gira la carta di sopra.",
+      "imageAlt": "il mazzo nascosto dietro la schiena",
+      "imagePrompt": "La bambina, vista da dietro, tiene il mazzo dietro la schiena e gira la carta in cima. Il gufetto mascotte la copre con le ali."
+    },
+    {
+      "text": "di' sbrilluccicus! e apri le carte. una sola è capovolta: la sua!",
+      "imageAlt": "una sola carta scoperta nel ventaglio",
+      "imagePrompt": "Un ventaglio di carte coperte con una sola carta scoperta che brilla; la bambina apprendista la indica felice."
+    }
+  ],
+  "finalMessage": "la carta si è capovolta da sola. incantesimo riuscito!",
+  "sticker": {
+    "id": "carta-capovolta",
+    "label": "carta capovolta",
+    "prompt": "Adesivo rotondo: una carta da gioco che fa una capriola con una scia di stelline, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

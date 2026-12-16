@@ -1,0 +1,49 @@
+{
+  "id": "riccio-di-foglie",
+  "title": "il riccio di foglie",
+  "subtitle": "un riccio con gli aculei d'autunno!",
+  "withAdult": false,
+  "durationMin": 20,
+  "difficulty": 1,
+  "hazards": [],
+  "materials": ["un foglio bianco", "una matita", "foglie secche", "colla stick"],
+  "adultNotes": {
+    "materials": ["Un foglio A4", "Foglie secche piccole", "Colla stick"],
+    "safety": ["Nessun rischio. Se le foglie sono grandi, aiutatela a spezzarle con le mani."],
+    "secret": "Le foglie sovrapposte come tegole, tutte nello stesso verso, fanno sembrare veri gli aculei del riccio. Partire dal fondo verso il musetto aiuta a coprire bene."
+  },
+  "coverPrompt": "Un collage di un riccio con aculei di foglie d'autunno rosse, gialle e marroni su un foglio bianco; il gufetto mascotte gli porta una mela piccola.",
+  "steps": [
+    {
+      "text": "disegna un grande ovale sul foglio. è il corpo del riccio.",
+      "imageAlt": "un ovale disegnato sul foglio",
+      "imagePrompt": "La mano di una bambina disegna a matita un grande ovale su un foglio bianco."
+    },
+    {
+      "text": "a un lato disegna il musetto a punta e il nasino.",
+      "imageAlt": "il musetto del riccio disegnato",
+      "imagePrompt": "La mano della bambina disegna un muso a punta con un nasino tondo da un lato dell'ovale."
+    },
+    {
+      "text": "passa la colla sulla schiena del riccio.",
+      "imageAlt": "colla sulla schiena del riccio",
+      "imagePrompt": "La mano della bambina passa la colla stick sulla parte alta dell'ovale."
+    },
+    {
+      "text": "attacca le foglie una sopra l'altra. sono gli aculei!",
+      "imageAlt": "foglie attaccate come aculei",
+      "imagePrompt": "Le dita della bambina attaccano foglie secche sovrapposte come aculei; il gufetto mascotte le passa una foglia gialla."
+    },
+    {
+      "text": "di' la formula: zampettus! il riccio è pronto per il letargo.",
+      "imageAlt": "il riccio di foglie finito",
+      "imagePrompt": "Il collage del riccio di foglie finito; la bambina apprendista lo mostra fiera, scintille dorate."
+    }
+  ],
+  "finalMessage": "il tuo riccio di foglie è bellissimo!",
+  "sticker": {
+    "id": "riccio-d-autunno",
+    "label": "riccio d'autunno",
+    "prompt": "Adesivo rotondo: un riccio con aculei di foglie rosse e gialle, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

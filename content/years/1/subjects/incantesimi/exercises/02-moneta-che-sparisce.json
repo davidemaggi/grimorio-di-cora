@@ -1,0 +1,60 @@
+{
+  "id": "moneta-che-sparisce",
+  "title": "la moneta che sparisce",
+  "subtitle": "un pacchetto di carta che inghiotte le monete!",
+  "withAdult": false,
+  "durationMin": 15,
+  "difficulty": 2,
+  "hazards": [],
+  "materials": ["una moneta grande", "un foglio di carta quadrato"],
+  "adultNotes": {
+    "materials": [
+      "Una moneta grande (2 euro)",
+      "Un foglio quadrato di circa 15 cm (anche carta da origami)"
+    ],
+    "safety": [
+      "Usate una moneta grande e tenete le monete piccole lontano da eventuali fratellini piccoli.",
+      "Provate il trucco con lei un paio di volte prima dello spettacolo."
+    ],
+    "secret": "È il pacchetto con l'uscita segreta. Piegando il foglio dal basso, poi i lati e infine la parte di sopra all'indietro, resta un'apertura sul lato in alto. Girando il pacchetto con l'apertura verso il basso, la moneta scivola nella mano che lo tiene. Il pacchetto sembra ancora chiuso: lei può strapparlo e mostrarlo vuoto."
+  },
+  "coverPrompt": "Un pacchetto di carta strappato da cui escono solo scintille dorate, nessuna moneta. Il gufetto mascotte guarda dentro il pacchetto stupito, le piume ritte.",
+  "steps": [
+    {
+      "text": "metti la moneta al centro del foglio.",
+      "imageAlt": "una moneta al centro di un foglio",
+      "imagePrompt": "Vista dall'alto: la mano di una bambina appoggia una moneta dorata al centro di un foglio quadrato su un tavolo."
+    },
+    {
+      "text": "piega il foglio dal basso, sopra la moneta. lascia spazio in alto.",
+      "imageAlt": "il foglio piegato sopra la moneta",
+      "imagePrompt": "Le mani della bambina piegano il lato inferiore del foglio verso l'alto, coprendo la moneta."
+    },
+    {
+      "text": "piega dietro il lato destro. poi piega dietro il lato sinistro.",
+      "imageAlt": "i lati del foglio piegati indietro",
+      "imagePrompt": "Le mani della bambina piegano all'indietro i lati destro e sinistro del foglio."
+    },
+    {
+      "text": "piega dietro anche la parte di sopra. sembra un pacchetto chiuso.",
+      "imageAlt": "un piccolo pacchetto di carta",
+      "imagePrompt": "Le mani della bambina tengono un piccolo pacchetto di carta ben chiuso."
+    },
+    {
+      "text": "segreto: il pacchetto ha una porticina in alto. giralo e la moneta scivola in mano.",
+      "imageAlt": "la moneta scivola nella mano",
+      "imagePrompt": "Vista segreta da sotto: la moneta scivola fuori dal pacchetto capovolto dentro le dita della bambina. Il gufetto mascotte sorride con l'ala sul becco."
+    },
+    {
+      "text": "tieni la moneta nascosta. di' sbrilluccicus! e strappa il pacchetto: è vuoto!",
+      "imageAlt": "il pacchetto strappato è vuoto",
+      "imagePrompt": "La bambina apprendista, vista di lato, strappa il pacchetto di carta e mostra che è vuoto; scintille dorate escono dalla carta."
+    }
+  ],
+  "finalMessage": "la moneta è sparita! sei una maga delle monete.",
+  "sticker": {
+    "id": "moneta-svanita",
+    "label": "moneta svanita",
+    "prompt": "Adesivo rotondo: una moneta dorata che si dissolve in stelline, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

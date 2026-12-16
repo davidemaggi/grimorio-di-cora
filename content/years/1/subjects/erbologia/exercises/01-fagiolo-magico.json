@@ -1,0 +1,76 @@
+{
+  "id": "fagiolo-magico",
+  "title": "il fagiolo magico",
+  "subtitle": "un seme che si sveglia giorno dopo giorno!",
+  "withAdult": true,
+  "durationMin": 10,
+  "difficulty": 1,
+  "hazards": ["liquid"],
+  "materials": ["un bicchiere trasparente", "cotone", "due o tre fagioli secchi", "un po' d'acqua"],
+  "adultNotes": {
+    "materials": [
+      "Un bicchiere di vetro o plastica trasparente",
+      "Cotone idrofilo",
+      "Fagioli secchi (borlotti o cannellini)",
+      "Acqua a temperatura ambiente"
+    ],
+    "safety": [
+      "I fagioli secchi crudi non vanno mangiati né messi in bocca: sono tossici da crudi.",
+      "Bagnate voi il cotone: deve essere umido, non in un lago d'acqua, se no il fagiolo marcisce.",
+      "Lavatevi le mani dopo aver toccato semi e cotone."
+    ],
+    "secret": "Il seme contiene la piantina in miniatura e la sua scorta di cibo. Con acqua e tepore si sveglia: prima esce la radice (scende per la gravità), poi il fusto sale verso la luce. Il vetro trasparente permette di vedere tutto. Dopo 10-14 giorni si può trapiantare in un vaso con la terra."
+  },
+  "coverPrompt": "Un bicchiere di vetro pieno di cotone bianco con un fagiolo da cui escono una radice e un germoglio verde con due foglioline, su un davanzale soleggiato. Il gufetto mascotte lo innaffia con un minuscolo annaffiatoio.",
+  "steps": [
+    {
+      "text": "metti il cotone nel bicchiere. l'adulto lo bagna con un po' d'acqua.",
+      "imageAlt": "cotone bagnato in un bicchiere",
+      "imagePrompt": "Le mani di una bambina infilano batuffoli di cotone in un bicchiere trasparente; una mano adulta li bagna con poca acqua.",
+      "day": 1
+    },
+    {
+      "text": "infila il fagiolo tra il cotone e il vetro. così lo vedi bene.",
+      "imageAlt": "un fagiolo contro il vetro del bicchiere",
+      "imagePrompt": "Primo piano: le dita della bambina spingono un fagiolo tra il cotone e la parete di vetro del bicchiere.",
+      "day": 1
+    },
+    {
+      "text": "metti il bicchiere vicino alla finestra. di' la formula: germoglius!",
+      "imageAlt": "il bicchiere sul davanzale",
+      "imagePrompt": "Il bicchiere con il fagiolo sul davanzale di una finestra luminosa; la bambina, di spalle, lo guarda; il gufetto mascotte fa la formula con le ali.",
+      "day": 1
+    },
+    {
+      "text": "il fagiolo si apre! esce una piccola radice bianca.",
+      "imageAlt": "una radice bianca esce dal fagiolo",
+      "imagePrompt": "Primo piano attraverso il vetro: il fagiolo si è spaccato e ne esce una radichetta bianca.",
+      "day": 3
+    },
+    {
+      "text": "la radice scende giù. un germoglio sale verso la luce.",
+      "imageAlt": "un germoglio verde sale",
+      "imagePrompt": "Attraverso il vetro: la radice scende nel cotone mentre un germoglio verde e ricurvo sale verso l'alto.",
+      "day": 5
+    },
+    {
+      "text": "spuntano le prime foglie verdi. il cotone deve restare umido.",
+      "imageAlt": "due foglioline verdi",
+      "imagePrompt": "Il germoglio ha aperto due foglioline verdi sopra il bordo del bicchiere; il gufetto mascotte le misura con un righello.",
+      "day": 7
+    },
+    {
+      "text": "la pianta è alta! l'adulto ti aiuta a metterla in un vaso.",
+      "imageAlt": "la piantina messa in un vaso",
+      "imagePrompt": "Le mani della bambina e di un adulto trapiantano insieme la piantina di fagiolo in un vaso di terra.",
+      "day": 10
+    }
+  ],
+  "finalMessage": "il tuo fagiolo è diventato una pianta. germoglius!",
+  "sticker": {
+    "id": "germoglio",
+    "label": "germoglio magico",
+    "prompt": "Adesivo rotondo: un fagiolo da cui spunta un germoglio verde con due foglie a cuore, contorno bianco spesso da adesivo, sfondo trasparente."
+  },
+  "diary": true
+}

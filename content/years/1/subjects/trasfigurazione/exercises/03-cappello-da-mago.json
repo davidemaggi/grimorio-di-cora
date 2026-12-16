@@ -1,0 +1,57 @@
+{
+  "id": "cappello-da-mago",
+  "title": "il cappello da maga",
+  "subtitle": "un foglio diventa un cappello!",
+  "withAdult": false,
+  "durationMin": 20,
+  "difficulty": 2,
+  "hazards": [],
+  "materials": [
+    "un foglio grande o una pagina di giornale",
+    "pennarelli o stelline adesive",
+    "nastro adesivo"
+  ],
+  "adultNotes": {
+    "materials": [
+      "Un foglio A3 o una doppia pagina di giornale",
+      "Pennarelli, stelline adesive",
+      "Nastro adesivo"
+    ],
+    "safety": ["Nessun rischio. Aiutatela a fare pieghe nette, passando l'unghia sulla piega."],
+    "secret": "È il classico cappello di carta: foglio piegato a metà, angoli in alto piegati verso il centro a formare un triangolo, strisce in basso piegate in su da entrambe le parti. Le pieghe nette lo rendono robusto."
+  },
+  "coverPrompt": "Un cappello di carta decorato con stelle e lune disegnate, appoggiato su una pila di libri; il gufetto mascotte ne indossa uno uguale ma minuscolo.",
+  "steps": [
+    {
+      "text": "prendi il foglio grande. piegalo a metà, dall'alto verso il basso.",
+      "imageAlt": "un foglio piegato a metà",
+      "imagePrompt": "Le mani di una bambina piegano a metà un grande foglio su un tavolo, passando il dito sulla piega."
+    },
+    {
+      "text": "piega i due angoli di sopra verso il centro. fanno un tetto.",
+      "imageAlt": "gli angoli piegati a triangolo",
+      "imagePrompt": "Le mani della bambina piegano i due angoli superiori verso il centro, formando un triangolo come un tetto."
+    },
+    {
+      "text": "piega in su la striscia di sotto. gira il foglio e fai lo stesso.",
+      "imageAlt": "la striscia piegata in su",
+      "imagePrompt": "Le mani della bambina piegano verso l'alto la striscia in fondo al foglio, a formare la tesa del cappello."
+    },
+    {
+      "text": "decora il cappello con stelle e lune.",
+      "imageAlt": "un cappello di carta decorato",
+      "imagePrompt": "Il cappello di carta sul tavolo; la mano della bambina disegna stelle e lune con un pennarello. Il gufetto mascotte attacca una stellina."
+    },
+    {
+      "text": "apri il cappello e mettilo in testa. miaoformis! sei una maga!",
+      "imageAlt": "la bambina con il cappello di carta",
+      "imagePrompt": "La bambina apprendista, vista di lato, indossa il cappello di carta decorato e alza un braccio; scintille dorate."
+    }
+  ],
+  "finalMessage": "hai trasformato un foglio in un cappello da maga!",
+  "sticker": {
+    "id": "cappello-di-carta",
+    "label": "cappello di carta",
+    "prompt": "Adesivo rotondo: un cappello di carta piegato con stelline disegnate, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

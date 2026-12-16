@@ -5,6 +5,7 @@ import { motion, useReducedMotion } from 'motion/react'
 import { useTurnPage } from '../lib/navigation'
 import { assetUrl } from '../lib/assets'
 import { imagePaths } from '../content/paths'
+import { Icon } from '../components/ornaments/Icon'
 import './IntroPage.css'
 
 const SEEN_KEY = 'grimorio:intro-seen'
@@ -77,13 +78,13 @@ export function IntroPage() {
           />
         ))}
       <motion.div
-        className="intro__sparkle kid-text"
+        className="intro__sparkle"
         initial={{ scale: 0.4, opacity: 0, rotate: -20 }}
         animate={{ scale: [0.4, 1.15, 1], opacity: [0, 1, 1], rotate: 0 }}
         transition={{ delay: 1.2, duration: 1.4 }}
         aria-hidden="true"
       >
-        ✦
+        <Icon name="sparkle" />
       </motion.div>
       <motion.div
         className="intro__flash"

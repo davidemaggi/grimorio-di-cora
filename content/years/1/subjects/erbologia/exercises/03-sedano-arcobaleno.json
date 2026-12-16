@@ -1,0 +1,62 @@
+{
+  "id": "sedano-arcobaleno",
+  "title": "il sedano arcobaleno",
+  "subtitle": "le foglie si colorano da sole!",
+  "withAdult": true,
+  "durationMin": 10,
+  "difficulty": 1,
+  "hazards": ["liquid", "mess"],
+  "materials": [
+    "due gambi di sedano con le foglie",
+    "due bicchieri",
+    "acqua",
+    "colorante alimentare rosso e blu"
+  ],
+  "adultNotes": {
+    "materials": [
+      "Due gambi di sedano con le foglie (più chiari sono, meglio si vede)",
+      "Due bicchieri d'acqua",
+      "Colorante alimentare liquido, abbondante (20-30 gocce)"
+    ],
+    "safety": [
+      "Riempite voi i bicchieri e tenete il colorante: macchia.",
+      "Il sedano colorato non va mangiato: buttatelo alla fine.",
+      "Il giorno dopo spezzate voi il gambo con le mani per mostrarle i canali colorati."
+    ],
+    "secret": "Il sedano ha dei tubicini (lo xilema) che portano l'acqua dalle radici alle foglie. L'acqua sale per capillarità e perché le foglie la evaporano. Il colorante viaggia con l'acqua e tinge le foglie: dopo 12-24 ore si vedono i bordi colorati, e spezzando il gambo si vedono i puntini colorati dei canali."
+  },
+  "coverPrompt": "Due gambi di sedano in bicchieri di acqua rossa e blu, con le foglie in cima tinte di rosso e di blu. Il gufetto mascotte guarda attraverso un gambo come un cannocchiale.",
+  "steps": [
+    {
+      "text": "l'adulto riempie due bicchieri d'acqua. aggiungi tante gocce di colore.",
+      "imageAlt": "gocce di colore nei bicchieri",
+      "imagePrompt": "Le mani di una bambina fanno cadere molte gocce rosse in un bicchiere e blu nell'altro; l'acqua si colora."
+    },
+    {
+      "text": "metti un gambo di sedano in ogni bicchiere. le foglie in alto.",
+      "imageAlt": "sedano nei bicchieri colorati",
+      "imagePrompt": "Le mani della bambina infilano un gambo di sedano in ogni bicchiere, foglie verso l'alto."
+    },
+    {
+      "text": "di' la formula: germoglius! ora aspetta fino a domani.",
+      "imageAlt": "i bicchieri sul tavolo la sera",
+      "imagePrompt": "I due bicchieri con il sedano sul tavolo di cucina alla sera; il gufetto mascotte dorme accanto con il cappellino calato."
+    },
+    {
+      "text": "guarda le foglie: sono colorate! il sedano ha tirato su il colore.",
+      "imageAlt": "foglie di sedano colorate",
+      "imagePrompt": "Primo piano delle foglie di sedano con i bordi tinti di rosso e di blu; la bambina, di lato, le guarda stupita."
+    },
+    {
+      "text": "l'adulto spezza il gambo. vedi i tubicini colorati dentro?",
+      "imageAlt": "il gambo spezzato con puntini colorati",
+      "imagePrompt": "Primo piano: due mani adulte hanno spezzato un gambo di sedano; nella sezione si vedono puntini rossi in fila. Il dito della bambina li indica."
+    }
+  ],
+  "finalMessage": "hai scoperto come le piante tirano su l'acqua!",
+  "sticker": {
+    "id": "sedano-arcobaleno",
+    "label": "sedano arcobaleno",
+    "prompt": "Adesivo rotondo: un gambo di sedano con foglie rosse e blu, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

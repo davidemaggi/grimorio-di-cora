@@ -1,0 +1,55 @@
+{
+  "id": "gara-di-volo",
+  "title": "la gara di volo",
+  "subtitle": "quale aereo vola più lontano?",
+  "withAdult": true,
+  "durationMin": 20,
+  "difficulty": 1,
+  "hazards": [],
+  "materials": ["due aeroplanini di carta", "nastro adesivo colorato", "un adulto che sfida"],
+  "adultNotes": {
+    "materials": [
+      "Due aeroplanini (anche di modelli diversi)",
+      "Nastro adesivo colorato per segnare la partenza"
+    ],
+    "safety": [
+      "Scegliete un corridoio o una stanza sgombra; lanciate lontano dalle persone.",
+      "Lasciatela vincere qualche volta, ma non sempre."
+    ],
+    "secret": "Contare i passi è la prima misura: confrontare le distanze e provare a modificare le ali (più grandi, piegate in su) è un vero esperimento scientifico."
+  },
+  "coverPrompt": "Due aeroplanini di carta colorati in volo uno accanto all'altro sopra una linea di partenza di nastro adesivo; il gufetto mascotte sventola una bandierina senza scritte.",
+  "steps": [
+    {
+      "text": "prepara due aeroplanini. uno per te e uno per l'adulto.",
+      "imageAlt": "due aeroplanini pronti",
+      "imagePrompt": "Due aeroplanini di carta di colori diversi appoggiati su un tavolo; le mani della bambina ne prendono uno."
+    },
+    {
+      "text": "segna la partenza con il nastro sul pavimento.",
+      "imageAlt": "una riga di nastro sul pavimento",
+      "imagePrompt": "Le mani della bambina attaccano una striscia di nastro colorato sul pavimento di un corridoio."
+    },
+    {
+      "text": "volavola! lanciate insieme al tre: uno, due, tre!",
+      "imageAlt": "due aerei lanciati insieme",
+      "imagePrompt": "La bambina e un adulto, visti di spalle, lanciano insieme i due aeroplanini dalla linea di partenza."
+    },
+    {
+      "text": "conta i passi fino a ogni aereo.",
+      "imageAlt": "la bambina conta i passi",
+      "imagePrompt": "La bambina, di lato, cammina a passi grandi verso un aeroplanino atterrato; il gufetto mascotte conta con le piume."
+    },
+    {
+      "text": "chi ha vinto? piega un po' le ali e riprova!",
+      "imageAlt": "la bambina sistema le ali",
+      "imagePrompt": "Le mani della bambina piegano leggermente in su il bordo delle ali dell'aeroplanino per un nuovo lancio."
+    }
+  ],
+  "finalMessage": "che gara! sei una campionessa del volo.",
+  "sticker": {
+    "id": "coppa-del-volo",
+    "label": "coppa del volo",
+    "prompt": "Adesivo rotondo: una coppetta dorata con due ali di carta, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

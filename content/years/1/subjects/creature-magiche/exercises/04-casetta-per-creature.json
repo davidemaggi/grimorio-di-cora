@@ -1,0 +1,60 @@
+{
+  "id": "casetta-per-creature",
+  "title": "la casetta per creature",
+  "subtitle": "una casa tutta per la tua creatura!",
+  "withAdult": false,
+  "durationMin": 25,
+  "difficulty": 2,
+  "hazards": [],
+  "materials": [
+    "una scatola da scarpe",
+    "cotone e foglie secche",
+    "pennarelli",
+    "la tua creatura di pigna"
+  ],
+  "adultNotes": {
+    "materials": [
+      "Una scatola da scarpe",
+      "Cotone, foglie, muschio secco, ritagli di stoffa",
+      "Pennarelli"
+    ],
+    "safety": [
+      "Nessun rischio. Se vuole una porta che si apre, disegnatela e lasciate che sia la fantasia a aprirla."
+    ],
+    "secret": "È gioco simbolico: costruire una casa per un personaggio la aiuta a inventare storie. Fatele domande: chi abita qui? cosa fa di notte?"
+  },
+  "coverPrompt": "Una scatola da scarpe trasformata in casetta, con porta e finestre disegnate, un lettino di cotone e foglie, e dentro la creatura di pigna. Il gufetto mascotte bussa alla porta.",
+  "steps": [
+    {
+      "text": "prendi una scatola da scarpe. sarà la casa della creatura.",
+      "imageAlt": "una scatola da scarpe aperta",
+      "imagePrompt": "Le mani di una bambina aprono una scatola da scarpe vuota sul pavimento."
+    },
+    {
+      "text": "disegna una porta e una finestra sulla scatola.",
+      "imageAlt": "porta e finestra disegnate",
+      "imagePrompt": "La mano della bambina disegna una porta tonda e una finestra con le tendine sul lato della scatola."
+    },
+    {
+      "text": "fai il letto con cotone e foglie secche.",
+      "imageAlt": "un letto di cotone nella scatola",
+      "imagePrompt": "Le mani della bambina sistemano cotone e foglie secche in un angolo della scatola come un lettino."
+    },
+    {
+      "text": "metti dentro la creatura di pigna. ora ha una casa!",
+      "imageAlt": "la creatura dentro la casetta",
+      "imagePrompt": "La creatura di pigna appoggiata sul lettino nella scatola; il gufetto mascotte le rimbocca le coperte."
+    },
+    {
+      "text": "di' la formula: zampettus! racconta a piumino chi ci abita.",
+      "imageAlt": "la bambina racconta al gufetto",
+      "imagePrompt": "La bambina apprendista, di lato, racconta qualcosa al gufetto mascotte davanti alla casetta; scintille dorate."
+    }
+  ],
+  "finalMessage": "la tua creatura ha una casa. che architetta!",
+  "sticker": {
+    "id": "casetta-magica",
+    "label": "casetta magica",
+    "prompt": "Adesivo rotondo: una casetta di cartone con una porta tonda e una finestrella illuminata, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

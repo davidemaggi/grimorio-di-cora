@@ -1,0 +1,52 @@
+{
+  "id": "aeroplanino-magico",
+  "title": "l'aeroplanino magico",
+  "subtitle": "un foglio che vola lontano!",
+  "withAdult": false,
+  "durationMin": 15,
+  "difficulty": 2,
+  "hazards": [],
+  "materials": ["un foglio di carta", "pennarelli"],
+  "adultNotes": {
+    "materials": ["Un foglio A4"],
+    "safety": [
+      "Si lancia lontano dalle persone, mai verso il viso.",
+      "Le prime pieghe fatele insieme: più sono nette, meglio vola."
+    ],
+    "secret": "È l'aereo a dardo: la punta pesante e le ali piatte e simmetriche lo fanno planare dritto. Se scende in picchiata, piegate un po' in su il bordo posteriore delle ali; se sale e cade, piegatelo in giù."
+  },
+  "coverPrompt": "Un aeroplanino di carta decorato con stelle che vola sopra un tavolo lasciando una scia dorata; il gufetto mascotte ci è seduto sopra come un pilota.",
+  "steps": [
+    {
+      "text": "piega il foglio a metà per lungo. poi riaprilo.",
+      "imageAlt": "un foglio piegato a metà per lungo",
+      "imagePrompt": "Le mani di una bambina piegano un foglio a metà nel senso della lunghezza e lo riaprono."
+    },
+    {
+      "text": "piega i due angoli di sopra fino alla riga in mezzo.",
+      "imageAlt": "angoli piegati verso il centro",
+      "imagePrompt": "Le mani della bambina piegano gli angoli in alto del foglio fino alla piega centrale, formando una punta."
+    },
+    {
+      "text": "piega ancora i lati fino alla riga. la punta diventa più stretta.",
+      "imageAlt": "una punta più stretta",
+      "imagePrompt": "Le mani della bambina piegano di nuovo i bordi verso il centro; la punta si fa più affilata."
+    },
+    {
+      "text": "chiudi l'aereo a metà. abbassa le ali, una per parte.",
+      "imageAlt": "le ali dell'aeroplanino",
+      "imagePrompt": "Le mani della bambina chiudono il foglio lungo la piega e abbassano le ali; il gufetto mascotte controlla che siano uguali."
+    },
+    {
+      "text": "di' la formula: volavola! lancialo dritto, lontano dalle persone.",
+      "imageAlt": "l'aeroplanino vola nella stanza",
+      "imagePrompt": "La bambina apprendista, di lato, lancia l'aeroplanino che vola dritto in una stanza luminosa; scintille dorate."
+    }
+  ],
+  "finalMessage": "il tuo aeroplanino vola. sei una pilota magica!",
+  "sticker": {
+    "id": "aeroplanino",
+    "label": "aeroplanino",
+    "prompt": "Adesivo rotondo: un aeroplanino di carta con una scia di stelline dorate, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

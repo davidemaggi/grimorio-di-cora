@@ -1,15 +1,18 @@
 .adult-box {
-  border: 3px solid var(--forest);
-  border-radius: 14px;
-  background: rgb(255 255 255 / 0.45);
+  border: 1.5px solid var(--gold-dull);
+  outline: 1px solid rgb(168 134 74 / 0.45);
+  outline-offset: 3px;
+  border-radius: 6px;
+  margin: 4px;
+  background: rgb(255 250 232 / 0.55);
 }
 
 .adult-box__summary {
   min-height: var(--touch);
   display: flex;
   align-items: center;
-  gap: 0.4em;
-  padding: 0 16px;
+  gap: 0.45em;
+  padding: 6px 14px;
   font-weight: 700;
   color: var(--forest);
   cursor: pointer;
@@ -20,33 +23,55 @@
   display: none;
 }
 
-.adult-box__summary::after {
-  content: '▾';
-  margin-left: auto;
+.adult-box__key {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--forest);
+  color: var(--gold-bright);
+  box-shadow:
+    inset 0 0 0 2px var(--forest),
+    inset 0 0 0 3.5px var(--gold);
+  font-size: 26px;
 }
 
-.adult-box[open] .adult-box__summary::after {
-  content: '▴';
+.adult-box__chevron {
+  margin-left: auto;
+  transition: transform 0.25s var(--ease-out);
+}
+
+.adult-box[open] .adult-box__chevron {
+  transform: rotate(180deg);
 }
 
 /* Testo per adulti: normale, più piccolo, ma comunque comodo da leggere. */
 .adult-box__body {
   padding: 0 18px 18px;
   font-size: 18px;
-  line-height: 1.5;
+  line-height: 1.55;
   text-transform: none;
   letter-spacing: 0;
   user-select: text;
   -webkit-user-select: text;
+  border-top: 1px solid rgb(168 134 74 / 0.45);
 }
 
 .adult-box__body h4 {
   margin: 14px 0 4px;
-  font-size: 18px;
-  color: var(--forest);
+  font-family: var(--font-title);
+  font-size: 17px;
+  letter-spacing: 0.04em;
+  color: var(--vermilion);
 }
 
 .adult-box__body ul {
   margin: 0;
   padding-left: 1.2em;
+}
+
+.adult-box__body li::marker {
+  color: var(--gold-dull);
 }

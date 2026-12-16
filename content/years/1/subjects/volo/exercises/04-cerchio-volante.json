@@ -1,0 +1,52 @@
+{
+  "id": "cerchio-volante",
+  "title": "il cerchio volante",
+  "subtitle": "una cannuccia che plana come un uccello!",
+  "withAdult": false,
+  "durationMin": 15,
+  "difficulty": 2,
+  "hazards": [],
+  "materials": ["una cannuccia", "un foglio di carta", "nastro adesivo"],
+  "adultNotes": {
+    "materials": ["Una cannuccia di carta o plastica", "Un foglio A4", "Nastro adesivo"],
+    "safety": [
+      "Le strisce si strappano a mano; se serve, piegate prima il foglio per strappare dritto.",
+      "Lanciatelo lontano dalle persone."
+    ],
+    "secret": "È il \"planatore ad anelli\": l'anello grande dietro fa da coda e lo tiene stabile, l'anello piccolo davanti fa da ala anteriore. Lanciato piano, con l'anello piccolo avanti, plana dritto molto lontano."
+  },
+  "coverPrompt": "Una cannuccia con un anello di carta grande dietro e uno piccolo davanti che plana nell'aria con una scia dorata; il gufetto mascotte lo insegue in volo.",
+  "steps": [
+    {
+      "text": "piega il foglio e strappa due strisce: una lunga e una corta.",
+      "imageAlt": "due strisce di carta strappate",
+      "imagePrompt": "Le mani di una bambina strappano due strisce da un foglio piegato, una lunga e una corta."
+    },
+    {
+      "text": "fai un cerchio grande con la striscia lunga. chiudilo con il nastro.",
+      "imageAlt": "un cerchio di carta grande",
+      "imagePrompt": "Le mani della bambina chiudono la striscia lunga ad anello e la fermano con il nastro adesivo."
+    },
+    {
+      "text": "fai un cerchio piccolo con la striscia corta.",
+      "imageAlt": "un cerchio di carta piccolo",
+      "imagePrompt": "Le mani della bambina chiudono la striscia corta in un anellino."
+    },
+    {
+      "text": "attacca i cerchi alla cannuccia: il grande dietro, il piccolo davanti.",
+      "imageAlt": "i cerchi attaccati alla cannuccia",
+      "imagePrompt": "Le mani della bambina fissano con il nastro l'anello grande a un'estremità della cannuccia e quello piccolo all'altra."
+    },
+    {
+      "text": "di' la formula: volavola! lancialo piano, con il cerchio piccolo avanti.",
+      "imageAlt": "il cerchio volante plana",
+      "imagePrompt": "La bambina apprendista, di lato, lancia piano il cerchio volante che plana lontano; scintille dorate, il gufetto mascotte lo insegue."
+    }
+  ],
+  "finalMessage": "il cerchio volante plana. sei un'inventrice!",
+  "sticker": {
+    "id": "cerchio-volante",
+    "label": "cerchio volante",
+    "prompt": "Adesivo rotondo: una cannuccia con due anelli di carta colorati in volo, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

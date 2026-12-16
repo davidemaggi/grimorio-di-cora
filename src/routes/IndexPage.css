@@ -1,97 +1,169 @@
 .index-head {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  align-items: center;
-  padding-right: 0 !important;
+  position: relative;
+  padding-top: 4px;
+}
+
+.index-head__title {
+  container-type: inline-size;
+}
+
+.index-head__owl {
+  position: absolute;
+  right: 0;
+  bottom: -40px;
+  width: clamp(56px, 16vw, 120px);
+  transform: rotate(6deg);
 }
 
 .index-year {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 6px;
 }
 
-.index-year h2 {
-  border-bottom: 3px solid var(--gold);
-  padding-bottom: 4px;
+/* Rubrica: titolo dell'anno in vermiglio tra due filetti. */
+.index-year__title {
+  font-size: calc(var(--text-body) * 1.05);
+  color: var(--vermilion);
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
-.index-subjects {
+.index-year__title::after {
+  content: '';
+  flex: 1;
+  border-top: 1.5px solid rgb(168 134 74 / 0.75);
+}
+
+.index-rubric {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
   grid-template-columns: 1fr;
-  gap: 16px;
 }
 
-.subject-card {
+.index-rubric li + li {
+  border-top: 1px solid rgb(168 134 74 / 0.45);
+}
+
+.rubric-row {
   width: 100%;
-  min-height: var(--touch);
+  min-height: 96px;
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 4px;
+  text-align: left;
+  border-radius: 6px;
+  transition: background-color 0.2s var(--ease-out);
+}
+
+.rubric-row:active {
+  background: rgb(201 149 44 / 0.16);
+}
+
+/* Capolettera della materia: lettera d'oro sul colore della materia. */
+.rubric-row__initial {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 3px;
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+  text-shadow:
+    0 -1px 0 rgb(255 240 190 / 0.6),
+    0 2px 0 rgb(40 20 5 / 0.85);
+  background:
+    radial-gradient(circle at 30% 25%, rgb(255 255 255 / 0.18), transparent 55%),
+    radial-gradient(circle, rgb(233 191 85 / 0.3) 1.2px, transparent 1.6px) 0 0 / 12px 12px,
+    var(--subject-color);
+  box-shadow:
+    inset 0 0 0 2px rgb(0 0 0 / 0.25),
+    0 0 0 3px var(--gold),
+    0 0 0 4px rgb(90 50 10 / 0.6),
+    0 4px 8px rgb(40 15 5 / 0.3);
+}
+
+.rubric-row__body {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  padding: 10px 10px 12px;
-  text-align: left;
-  border-radius: 16px;
-  background: rgb(255 255 255 / 0.5);
-  border: 3px solid var(--subject-color);
-  border-left-width: 14px;
-  box-shadow: 0 4px 0 rgb(90 60 30 / 0.25);
+  gap: 4px;
+  min-width: 0;
 }
 
-.subject-card:active {
-  transform: translateY(3px);
-  box-shadow: none;
-}
-
-.subject-card__title {
+.rubric-row__title {
+  min-width: 0;
+  hyphens: auto;
+  overflow-wrap: break-word;
   font-weight: 700;
-  color: var(--subject-color);
-  padding: 0 6px;
+  line-height: 1.15;
+  color: var(--ink);
 }
 
-.subject-card__progress {
+.rubric-row__stars {
   display: flex;
   gap: 4px;
-  padding: 0 6px;
-  font-size: 30px;
+  font-size: 26px;
 }
 
-.dot {
-  color: rgb(90 65 40 / 0.25);
-}
-
-.dot--done {
-  color: var(--amber);
-}
-
+/* Le stelle non ancora guadagnate sono incise, quelle guadagnate brillano in oro. */
 .index-locked {
   display: flex;
   align-items: center;
   gap: 0.4em;
-  min-height: 80px;
+  min-height: 88px;
   padding: 12px 18px;
-  border: 3px dashed rgb(90 65 40 / 0.45);
-  border-radius: 16px;
   color: var(--ink-soft);
   font-weight: 700;
+  border: 1.5px dashed rgb(168 134 74 / 0.8);
+  border-radius: 4px;
 }
 
-.index-stickers {
-  align-self: center;
-  margin-top: 8px;
+.index-foot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 8px;
 }
 
 @media (min-width: 700px) {
-  .index-subjects {
+  .index-rubric {
     grid-template-columns: 1fr 1fr;
+    column-gap: 40px;
+  }
+
+  .index-rubric li + li {
+    border-top: 0;
+  }
+
+  .index-rubric li {
+    border-bottom: 1px solid rgb(168 134 74 / 0.45);
+  }
+
+  .index-head__owl {
+    width: 120px;
   }
 }
 
-@media (min-width: 1100px) {
-  .index-subjects {
-    grid-template-columns: 1fr 1fr 1fr;
+/* Telefoni stretti: capolettera più piccolo per lasciare spazio al nome della materia. */
+@media (max-width: 380px) {
+  .rubric-row {
+    grid-template-columns: 56px 1fr;
+    gap: 12px;
+  }
+
+  .rubric-row__initial {
+    width: 56px;
+    height: 56px;
+    font-size: 40px;
   }
 }

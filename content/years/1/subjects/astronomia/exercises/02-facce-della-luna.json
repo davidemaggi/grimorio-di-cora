@@ -1,0 +1,56 @@
+{
+  "id": "facce-della-luna",
+  "title": "le facce della luna",
+  "subtitle": "perché la luna cambia forma?",
+  "withAdult": true,
+  "durationMin": 15,
+  "difficulty": 2,
+  "hazards": [],
+  "materials": ["una palla bianca", "una torcia", "una stanza buia", "un adulto che fa il sole"],
+  "adultNotes": {
+    "materials": [
+      "Una palla chiara (da tennis bianca o di polistirolo)",
+      "Una torcia potente o una lampada senza paralume, ferma su un mobile"
+    ],
+    "safety": [
+      "Liberate il pavimento: si gira su se stessi al buio.",
+      "La luce non va puntata negli occhi.",
+      "Fate girare piano, per non farle venire il capogiro."
+    ],
+    "secret": "La torcia è il Sole, la palla la Luna, la testa di lei la Terra. Girando su se stessa con la palla davanti, vede la parte illuminata della palla cambiare: tutta (luna piena, con la torcia alle spalle), metà (primo e ultimo quarto), niente (luna nuova, verso la torcia). La Luna non cambia: cambia quanta parte illuminata vediamo."
+  },
+  "coverPrompt": "Una palla bianca illuminata a metà da una torcia in una stanza buia, con le fasi della luna disegnate in fila sopra come un arco. Il gufetto mascotte tiene una minuscola luna.",
+  "steps": [
+    {
+      "text": "fai buio nella stanza. l'adulto tiene la torcia: è il sole.",
+      "imageAlt": "un adulto tiene la torcia al buio",
+      "imagePrompt": "Stanza buia: un adulto, visto di spalle, tiene ferma una torcia accesa su un mobile, come un piccolo sole."
+    },
+    {
+      "text": "tieni la palla bianca con il braccio teso. è la luna.",
+      "imageAlt": "la bambina tiene la palla in alto",
+      "imagePrompt": "La bambina, di profilo, tiene una palla bianca davanti a sé con il braccio teso."
+    },
+    {
+      "text": "la tua testa è la terra. gira piano su te stessa.",
+      "imageAlt": "la bambina gira su se stessa",
+      "imagePrompt": "La bambina, vista di lato, ruota piano su se stessa tenendo la palla davanti; il gufetto mascotte gira con lei."
+    },
+    {
+      "text": "guarda la palla mentre giri. la parte luminosa cambia forma!",
+      "imageAlt": "la palla illuminata a metà",
+      "imagePrompt": "Primo piano della palla: una metà illuminata e una in ombra, come una mezza luna."
+    },
+    {
+      "text": "stellarium! hai visto la luna piena, mezza e nuova.",
+      "imageAlt": "le forme della luna in fila",
+      "imagePrompt": "Le fasi della luna disegnate in fila in oro su un cielo notturno; la bambina apprendista le indica felice."
+    }
+  ],
+  "finalMessage": "ora sai perché la luna cambia faccia!",
+  "sticker": {
+    "id": "falce-di-luna",
+    "label": "falce di luna",
+    "prompt": "Adesivo rotondo: una falce di luna dorata sorridente con una stellina, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

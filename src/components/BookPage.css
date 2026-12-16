@@ -7,25 +7,74 @@
   touch-action: pan-y;
   user-select: none;
   -webkit-user-select: none;
+  --frame-inset: 10px;
+}
+
+/* Doppio filetto d'oro spento lungo il bordo del foglio. */
+.page-frame {
+  position: absolute;
+  inset: var(--frame-inset);
+  left: calc(var(--frame-inset) + 10px);
+  pointer-events: none;
+  border: 1.5px solid rgb(168 134 74 / 0.75);
+  box-shadow:
+    inset 0 0 0 4px transparent,
+    inset 0 0 0 5px rgb(168 134 74 / 0.4);
+}
+
+.page-frame__corner {
+  position: absolute;
+  width: 46px;
+  height: 46px;
+}
+
+.page-frame__corner--tl {
+  top: -6px;
+  left: -6px;
+}
+
+.page-frame__corner--tr {
+  top: -6px;
+  right: -6px;
+  transform: scaleX(-1);
+}
+
+.page-frame__corner--bl {
+  bottom: -6px;
+  left: -6px;
+  transform: scaleY(-1);
+}
+
+.page-frame__corner--br {
+  bottom: -6px;
+  right: -6px;
+  transform: scale(-1, -1);
 }
 
 .page__content {
+  position: relative;
   flex: 1;
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 28px 22px 12px 30px;
+  padding: 30px 18px 12px 30px;
+}
+
+.page__inner {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 22px;
+  max-width: 880px;
+  margin-inline: auto;
+  container-type: inline-size;
 }
 
 .page__nav {
+  position: relative;
   display: grid;
   grid-template-columns: var(--touch) 1fr var(--touch);
   align-items: center;
   gap: 12px;
-  padding: 10px 16px 14px 24px;
-  border-top: 2px dashed rgb(120 80 40 / 0.3);
+  padding: 6px 22px 20px 32px;
 }
 
 .page__nav-center {
@@ -34,47 +83,68 @@
   gap: 12px;
 }
 
-.page__arrow,
-.page__arrow-spacer {
+.page__seal,
+.page__seal-spacer {
   width: var(--touch);
   height: var(--touch);
 }
 
-.page__arrow {
+/* Sigillo di ceralacca con la freccia impressa in oro. */
+.page__seal {
   display: grid;
   place-items: center;
-  border-radius: 50%;
-  background: var(--bordeaux);
-  color: var(--parchment-light);
-  font-size: 30px;
+  border-radius: 46% 54% 50% 50% / 52% 46% 54% 48%;
+  background: radial-gradient(
+    circle at 35% 30%,
+    #a83a32,
+    var(--vermilion) 55%,
+    var(--vermilion-deep)
+  );
+  color: var(--gold-bright);
+  font-size: 34px;
   box-shadow:
-    0 3px 0 #3a0e0e,
-    0 6px 12px rgb(0 0 0 / 0.25);
+    inset 0 0 0 5px rgb(0 0 0 / 0.12),
+    inset 0 2px 0 7px rgb(255 255 255 / 0.06),
+    0 4px 10px rgb(60 20 5 / 0.4);
+  transition: transform 0.15s var(--ease-out);
 }
 
-.page__arrow:active {
-  transform: translateY(2px);
-  box-shadow: 0 1px 0 #3a0e0e;
+.page__seal--next {
+  border-radius: 54% 46% 48% 52% / 48% 54% 46% 52%;
 }
 
-/* Freccia "avanti" a forma di angolo di pagina sollevato. */
-.page__arrow--next {
-  border-radius: 50% 50% 8px 50%;
-  background: linear-gradient(135deg, var(--bordeaux-light), var(--bordeaux) 60%);
+.page__seal .icon {
+  filter: drop-shadow(0 1px 0 rgb(40 5 5 / 0.8));
+}
+
+.page__seal:active {
+  transform: scale(0.92) rotate(-6deg);
 }
 
 @media (min-width: 768px) {
+  .page {
+    --frame-inset: 16px;
+  }
+
+  .page-frame__corner {
+    width: 64px;
+    height: 64px;
+  }
+
   .page__content {
-    padding: 40px 48px 16px 56px;
-    gap: 28px;
+    padding: 48px 56px 16px 64px;
+  }
+
+  .page__inner {
+    gap: 30px;
   }
 
   .page__nav {
-    padding: 14px 32px 20px 48px;
+    padding: 10px 44px 30px 56px;
   }
 }
 
 /* Il primo blocco lascia spazio al nastro segnalibro. */
-.page--ribbon .page__content > :first-child {
+.page--ribbon .page__inner > :first-child {
   padding-right: 64px;
 }

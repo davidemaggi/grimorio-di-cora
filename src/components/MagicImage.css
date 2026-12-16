@@ -3,35 +3,50 @@
   width: 100%;
   height: auto;
   object-fit: cover;
-  border-radius: 14px;
-  background: var(--parchment-dark);
+  border-radius: 4px;
+  background: var(--vellum-dark);
 }
 
+/* Immagine mancante: una tavola incisa che aspetta il pittore. */
 .magic-image--missing {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 0.25em;
-  padding: 0.75em;
-  box-sizing: border-box;
+  padding: 0.9em;
   text-align: center;
   color: var(--ink-soft);
   background:
-    radial-gradient(ellipse at 30% 20%, rgb(255 250 235 / 0.7), transparent 60%),
-    radial-gradient(ellipse at 70% 90%, rgb(160 120 60 / 0.25), transparent 55%),
-    var(--parchment-dark);
-  border: 4px double var(--gold);
+    radial-gradient(ellipse at 50% 45%, rgb(248 238 211 / 0.95) 25%, rgb(248 238 211 / 0) 70%),
+    repeating-linear-gradient(-45deg, rgb(87 57 31 / 0.16) 0 1px, transparent 1px 7px),
+    repeating-linear-gradient(45deg, rgb(87 57 31 / 0.08) 0 1px, transparent 1px 11px),
+    var(--vellum-dark);
   overflow: hidden;
 }
 
+.magic-image--missing::before {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1.5px solid rgb(87 57 31 / 0.45);
+  box-shadow:
+    inset 0 0 0 3px transparent,
+    inset 0 0 0 4px rgb(87 57 31 / 0.25);
+  pointer-events: none;
+}
+
 .magic-image__star {
-  font-size: 1.4em;
+  position: relative;
+  font-size: 1.5em;
   color: var(--gold);
 }
 
 .magic-image__alt {
-  font-size: clamp(24px, 0.85em, 28px);
+  position: relative;
+  font-size: clamp(24px, 0.8em, 28px);
   line-height: 1.2;
   text-transform: uppercase;
+  max-width: 22ch;
 }

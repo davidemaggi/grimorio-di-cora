@@ -1,0 +1,49 @@
+{
+  "id": "ventaglio-magico",
+  "title": "il ventaglio magico",
+  "subtitle": "avanti e indietro, il foglio si trasforma!",
+  "withAdult": false,
+  "durationMin": 15,
+  "difficulty": 1,
+  "hazards": [],
+  "materials": ["un foglio colorato", "pennarelli", "nastro adesivo"],
+  "adultNotes": {
+    "materials": ["Un foglio A4 colorato o disegnato", "Pennarelli", "Nastro adesivo"],
+    "safety": ["Nessun rischio. Le prime strisce aiutatela a farle larghe un dito."],
+    "secret": "È la piega a fisarmonica: piegando avanti e indietro strisce uguali, il foglio diventa rigido e si apre a ventaglio quando si stringe una delle estremità."
+  },
+  "coverPrompt": "Un ventaglio di carta colorato con disegni di stelle, aperto come una coda di pavone; il gufetto mascotte si fa vento con le piume arruffate.",
+  "steps": [
+    {
+      "text": "decora il foglio con disegni magici: stelle, lune, gufi.",
+      "imageAlt": "un foglio decorato con stelle",
+      "imagePrompt": "Vista dall'alto: la mano di una bambina disegna stelle e lune colorate su un foglio."
+    },
+    {
+      "text": "piega il bordo in su, una striscia stretta. poi gira il foglio.",
+      "imageAlt": "la prima piega a striscia",
+      "imagePrompt": "Le mani della bambina piegano una striscia stretta lungo il bordo del foglio."
+    },
+    {
+      "text": "piega ancora una striscia. avanti e indietro, come una fisarmonica.",
+      "imageAlt": "il foglio piegato a fisarmonica",
+      "imagePrompt": "Le mani della bambina piegano il foglio avanti e indietro a fisarmonica; il gufetto mascotte suona una piccola fisarmonica."
+    },
+    {
+      "text": "stringi il fondo con il nastro adesivo. apri la parte di sopra.",
+      "imageAlt": "il fondo stretto con il nastro",
+      "imagePrompt": "Le mani della bambina stringono un'estremità delle pieghe e la fermano con il nastro adesivo; l'altra estremità si apre."
+    },
+    {
+      "text": "di' la formula: miaoformis! il foglio è diventato un ventaglio!",
+      "imageAlt": "la bambina si fa vento",
+      "imagePrompt": "La bambina apprendista, di lato, si fa vento con il ventaglio colorato; i capelli svolazzano, scintille dorate."
+    }
+  ],
+  "finalMessage": "il foglio si è trasformato. che vento magico!",
+  "sticker": {
+    "id": "ventaglio-di-stelle",
+    "label": "ventaglio di stelle",
+    "prompt": "Adesivo rotondo: un ventaglio di carta aperto con stelline dorate, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

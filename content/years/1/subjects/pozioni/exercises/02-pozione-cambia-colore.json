@@ -1,0 +1,67 @@
+{
+  "id": "pozione-cambia-colore",
+  "title": "la pozione cambia colore",
+  "subtitle": "una pozione viola che diventa rosa e verde!",
+  "withAdult": true,
+  "durationMin": 20,
+  "difficulty": 2,
+  "hazards": ["liquid", "mess"],
+  "materials": [
+    "acqua viola di cavolo rosso, la prepara l'adulto",
+    "tre bicchieri trasparenti",
+    "aceto",
+    "bicarbonato",
+    "un cucchiaino",
+    "un vassoio con il bordo"
+  ],
+  "adultNotes": {
+    "materials": [
+      "3-4 foglie di cavolo rosso",
+      "Una ciotola di acqua fredda (circa 300 ml) e un colino",
+      "Aceto bianco",
+      "Bicarbonato di sodio",
+      "Tre bicchieri trasparenti e un vassoio"
+    ],
+    "safety": [
+      "Preparate voi la pozione: spezzettate le foglie di cavolo con le mani e strofinatele a lungo nell'acqua fredda finché diventa viola, poi filtrate con il colino.",
+      "L'aceto brucia se finisce negli occhi: versatelo voi o tenete la bottiglia insieme a lei.",
+      "La pozione non si beve: ditelo prima di cominciare.",
+      "Il cavolo può macchiare i vestiti: grembiule o maglietta vecchia."
+    ],
+    "secret": "Il cavolo rosso contiene antociani, pigmenti che cambiano colore con l'acidità (pH). L'aceto è acido e rende la pozione rosa-rossa; il bicarbonato è basico e la fa diventare verde-blu. Il bicchiere lasciato viola serve da confronto, come in un vero esperimento."
+  },
+  "coverPrompt": "Tre bicchieri di vetro su un vassoio: uno rosa acceso, uno viola, uno verde-blu, con riflessi luminosi. Il gufetto mascotte li guarda a bocca aperta, le piume che cambiano colore per lo stupore.",
+  "steps": [
+    {
+      "text": "versa un po' di pozione viola in ogni bicchiere. sono tre calderoni.",
+      "imageAlt": "tre bicchieri con un liquido viola",
+      "imagePrompt": "Vista dall'alto: le mani di una bambina versano un liquido viola da una caraffa in tre bicchieri trasparenti allineati su un vassoio con il bordo."
+    },
+    {
+      "text": "nel primo bicchiere metti un cucchiaino di aceto. guarda: diventa rosa!",
+      "imageAlt": "il liquido viola diventa rosa",
+      "imagePrompt": "Primo piano: la mano di una bambina, guidata da una mano adulta, versa un cucchiaino di liquido chiaro nel primo bicchiere; il viola si trasforma in un rosa brillante con piccoli vortici."
+    },
+    {
+      "text": "nel secondo metti un cucchiaino di bicarbonato. mescola piano. diventa verde!",
+      "imageAlt": "il liquido viola diventa verde",
+      "imagePrompt": "Primo piano: la mano di una bambina fa cadere polvere bianca dal cucchiaino nel secondo bicchiere e mescola; il liquido viola diventa verde-blu."
+    },
+    {
+      "text": "il terzo bicchiere resta viola. serve per fare il confronto.",
+      "imageAlt": "tre bicchieri rosa, viola e verde",
+      "imagePrompt": "Tre bicchieri in fila sul vassoio: rosa, viola, verde-blu. Il gufetto mascotte indica con l'ala quello viola al centro, con aria da scienziato."
+    },
+    {
+      "text": "di' la formula: bollibollus! tre colori da una sola pozione!",
+      "imageAlt": "la bambina alza le braccia felice",
+      "imagePrompt": "La bambina apprendista, vista di lato, alza le braccia felice davanti ai tre bicchieri colorati. Scintille dorate nell'aria, il gufetto mascotte applaude."
+    }
+  ],
+  "finalMessage": "hai fatto cambiare colore a una pozione. che magia!",
+  "sticker": {
+    "id": "pozione-arcobaleno",
+    "label": "pozione arcobaleno",
+    "prompt": "Adesivo rotondo: tre piccole fiale rosa, viola e verde che si toccano, con una stellina dorata, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

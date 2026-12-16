@@ -1,0 +1,52 @@
+{
+  "id": "creatura-di-pigna",
+  "title": "la creatura di pigna",
+  "subtitle": "una pigna diventa un animale magico!",
+  "withAdult": false,
+  "durationMin": 20,
+  "difficulty": 1,
+  "hazards": [],
+  "materials": ["una pigna", "foglie e rametti", "plastilina"],
+  "adultNotes": {
+    "materials": ["Una pigna asciutta e pulita", "Foglie, rametti, piume trovate", "Plastilina"],
+    "safety": [
+      "Raccogliete solo materiali caduti a terra e asciutti; scartate bacche e funghi.",
+      "Lavatevi le mani dopo la raccolta."
+    ],
+    "secret": "Non c'è un trucco: la magia è l'immaginazione. Le scaglie della pigna tengono ferme foglie e rametti senza colla; la plastilina fa da collante per il musetto."
+  },
+  "coverPrompt": "Una creatura fatta con una pigna, ali di foglie rosse, zampette di rametti e un musetto di plastilina, su un muschio verde. Il gufetto mascotte le stringe la zampa.",
+  "steps": [
+    {
+      "text": "raccogli una pigna, foglie e rametti caduti a terra.",
+      "imageAlt": "pigne e foglie raccolte",
+      "imagePrompt": "Le mani di una bambina raccolgono una pigna e qualche foglia da terra in un bosco d'autunno."
+    },
+    {
+      "text": "la pigna è il corpo. infila due foglie tra le scaglie: sono ali!",
+      "imageAlt": "foglie infilate nella pigna come ali",
+      "imagePrompt": "Le dita della bambina infilano due foglie tra le scaglie della pigna, come ali."
+    },
+    {
+      "text": "infila due rametti sotto la pigna. sono le zampe.",
+      "imageAlt": "rametti come zampe della pigna",
+      "imagePrompt": "Le mani della bambina infilano due rametti nella base della pigna; ora sta in piedi."
+    },
+    {
+      "text": "con la plastilina fai il musetto e un piccolo becco.",
+      "imageAlt": "un musetto di plastilina",
+      "imagePrompt": "Primo piano: le dita della bambina modellano un musetto di plastilina con un becco e lo attaccano in cima alla pigna."
+    },
+    {
+      "text": "di' la formula: zampettus! dai un nome alla tua creatura.",
+      "imageAlt": "la creatura di pigna è pronta",
+      "imagePrompt": "La creatura di pigna finita sul palmo della bambina apprendista; il gufetto mascotte le fa un inchino. Scintille dorate."
+    }
+  ],
+  "finalMessage": "hai dato vita a una creatura magica!",
+  "sticker": {
+    "id": "creatura-di-pigna",
+    "label": "creatura di pigna",
+    "prompt": "Adesivo rotondo: una buffa creatura di pigna con ali di foglia rossa, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

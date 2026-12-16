@@ -1,0 +1,70 @@
+{
+  "id": "fango-che-obbedisce",
+  "title": "il fango che obbedisce",
+  "subtitle": "duro se lo colpisci, liquido se sei gentile!",
+  "withAdult": true,
+  "durationMin": 20,
+  "difficulty": 2,
+  "hazards": ["liquid", "mess"],
+  "materials": [
+    "una ciotola grande",
+    "amido di mais",
+    "acqua",
+    "colorante alimentare, se vuoi",
+    "un cucchiaio"
+  ],
+  "adultNotes": {
+    "materials": [
+      "Amido di mais (maizena), circa 8 cucchiai",
+      "Acqua a temperatura ambiente, circa 4 cucchiai (proporzione 2 a 1)",
+      "Qualche goccia di colorante alimentare (facoltativo)",
+      "Una ciotola larga, una tovaglia lavabile o un vassoio"
+    ],
+    "safety": [
+      "Aggiungete voi l'acqua poco alla volta: se è troppo liquido, aggiungete amido.",
+      "Non si mette in bocca: è solo da toccare.",
+      "Non buttatelo nel lavandino, può intasare lo scarico: lasciatelo seccare e buttatelo nei rifiuti.",
+      "Sporca ma si lava via facilmente con l'acqua: grembiule e maniche arrotolate."
+    ],
+    "secret": "È un fluido non newtoniano: le particelle di amido sono sospese nell'acqua. Se lo colpisci forte, le particelle si incastrano e diventa solido; se lo muovi piano, scivolano una sull'altra e si comporta come un liquido."
+  },
+  "coverPrompt": "Una ciotola di fango bianco e verde lucido; una piccola mano lo colpisce e il fango resta duro come pietra, mentre da un'altra parte cola giù come miele. Il gufetto mascotte guarda perplesso.",
+  "steps": [
+    {
+      "text": "metti quattro cucchiai di amido nella ciotola. è morbido come neve.",
+      "imageAlt": "polvere bianca nella ciotola",
+      "imagePrompt": "Le mani di una bambina versano cucchiaiate di polvere bianca in una ciotola larga su un vassoio. La polvere fa una piccola montagnola morbida."
+    },
+    {
+      "text": "l'adulto aggiunge l'acqua piano piano. tu mescola con il cucchiaio.",
+      "imageAlt": "mescolare il fango nella ciotola",
+      "imagePrompt": "Una mano adulta versa un filo d'acqua nella ciotola mentre la bambina mescola con un cucchiaio; si forma una crema densa."
+    },
+    {
+      "text": "colpisci il fango con un dito, veloce. è duro come pietra!",
+      "imageAlt": "un dito colpisce il fango duro",
+      "imagePrompt": "Primo piano: il dito della bambina picchietta veloce sulla superficie del fango, che resta liscia e dura. Il gufetto mascotte bussa anche lui con l'ala."
+    },
+    {
+      "text": "ora infila il dito piano piano. diventa liquido!",
+      "imageAlt": "il dito affonda piano nel fango",
+      "imagePrompt": "Primo piano: il dito della bambina affonda lentamente nel fango come se fosse acqua."
+    },
+    {
+      "text": "prendine un po' in mano e stringi forte. poi apri la mano: cola via!",
+      "imageAlt": "il fango cola dalla mano aperta",
+      "imagePrompt": "La mano della bambina si apre e il fango, prima stretto a palla, cola giù tra le dita come miele dentro la ciotola."
+    },
+    {
+      "text": "di' la formula: bollibollus! il fango obbedisce a chi è gentile.",
+      "imageAlt": "la bambina sorride con le mani sporche",
+      "imagePrompt": "La bambina apprendista, vista di lato, mostra le mani impiastricciate ridendo; il gufetto mascotte ha una macchiolina di fango sul cappellino."
+    }
+  ],
+  "finalMessage": "hai domato il fango magico. che coraggio!",
+  "sticker": {
+    "id": "fango-ubbidiente",
+    "label": "fango ubbidiente",
+    "prompt": "Adesivo rotondo: una ciotolina con fango verde lucido e un ditino che ci rimbalza sopra, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

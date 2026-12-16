@@ -1,0 +1,48 @@
+.piumino {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 3px 4px rgb(60 30 10 / 0.25));
+}
+
+.piumino--stamp {
+  filter: none;
+}
+
+/* Battito di ciglia ogni tanto: gli occhi si chiudono per un attimo. */
+.piumino__eyes {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: piumino-blink 5.5s infinite;
+}
+
+.piumino--stamp .piumino__eyes {
+  animation: none;
+}
+
+@keyframes piumino-blink {
+  0%,
+  94%,
+  100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.1);
+  }
+}
+
+.piumino--cheer {
+  animation: piumino-hop 0.9s cubic-bezier(0.3, 0.7, 0.4, 1) 3;
+  transform-origin: bottom center;
+}
+
+@keyframes piumino-hop {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-14%);
+  }
+}

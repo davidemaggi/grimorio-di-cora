@@ -1,0 +1,65 @@
+{
+  "id": "testa-d-erba",
+  "title": "la testa d'erba",
+  "subtitle": "una faccia buffa che si fa crescere i capelli!",
+  "withAdult": true,
+  "durationMin": 15,
+  "difficulty": 1,
+  "hazards": ["liquid"],
+  "materials": [
+    "un vasetto di yogurt pulito",
+    "pennarelli",
+    "cotone",
+    "semi di crescione",
+    "un po' d'acqua"
+  ],
+  "adultNotes": {
+    "materials": [
+      "Un vasetto di yogurt vuoto e lavato",
+      "Pennarelli indelebili",
+      "Cotone idrofilo",
+      "Semi di crescione (o di prato)",
+      "Acqua"
+    ],
+    "safety": [
+      "Bagnate voi il cotone: umido, non zuppo.",
+      "I semi non vanno messi in bocca: tenete la bustina voi.",
+      "Lavatevi le mani alla fine."
+    ],
+    "secret": "Il crescione germoglia in 1-2 giorni e cresce in fretta: in meno di una settimana la faccia ha i \"capelli\". Più luce riceve, più i capelli crescono dritti; se la girate ogni giorno, crescono pettinati."
+  },
+  "coverPrompt": "Un vasetto di yogurt con una faccia buffa disegnata e una chioma folta di germogli verdi come capelli spettinati. Il gufetto mascotte gli fa la riga con un pettinino.",
+  "steps": [
+    {
+      "text": "disegna una faccia buffa sul vasetto di yogurt.",
+      "imageAlt": "una faccia disegnata sul vasetto",
+      "imagePrompt": "Le mani di una bambina disegnano una faccia buffa sorridente su un vasetto di yogurt con i pennarelli."
+    },
+    {
+      "text": "metti il cotone dentro. l'adulto lo bagna con l'acqua.",
+      "imageAlt": "cotone bagnato nel vasetto",
+      "imagePrompt": "Le mani della bambina premono il cotone nel vasetto; una mano adulta lo bagna con poca acqua."
+    },
+    {
+      "text": "spargi pochi semi sopra il cotone. bastano due pizzichi.",
+      "imageAlt": "semi sparsi sul cotone",
+      "imagePrompt": "Primo piano: le dita della bambina spargono minuscoli semi sul cotone bianco."
+    },
+    {
+      "text": "di' la formula: germoglius! metti il vasetto alla luce.",
+      "imageAlt": "il vasetto sulla finestra",
+      "imagePrompt": "Il vasetto con la faccia disegnata sul davanzale soleggiato; il gufetto mascotte lancia polvere dorata sopra."
+    },
+    {
+      "text": "dopo pochi giorni la testa ha i capelli verdi! puoi pettinarli.",
+      "imageAlt": "capelli verdi sul vasetto",
+      "imagePrompt": "Il vasetto ha una chioma verde di germogli; la mano della bambina li accarezza ridendo."
+    }
+  ],
+  "finalMessage": "la testa d'erba ha i capelli. sei una giardiniera magica!",
+  "sticker": {
+    "id": "testa-d-erba",
+    "label": "testa d'erba",
+    "prompt": "Adesivo rotondo: un vasetto con faccina sorridente e capelli d'erba verdi spettinati, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

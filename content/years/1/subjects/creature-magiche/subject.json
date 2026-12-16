@@ -1,0 +1,9 @@
+{
+  "id": "creature-magiche",
+  "title": "creature magiche",
+  "spell": "zampettus!",
+  "description": "creature di pigne e foglie, orme misteriose e casette nel bosco.",
+  "order": 6,
+  "color": "#6b4a1f",
+  "headerPrompt": "Un tappeto di foglie d'autunno con pigne, ghiande, rametti e una piccola creatura fatta di pigna con ali di foglia. La bambina apprendista, di lato, la tiene sul palmo; il gufetto mascotte la saluta con un'ala."
+}

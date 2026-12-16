@@ -1,0 +1,62 @@
+{
+  "id": "diario-della-luna",
+  "title": "il diario della luna",
+  "subtitle": "disegna la luna per due settimane!",
+  "withAdult": true,
+  "durationMin": 5,
+  "difficulty": 1,
+  "hazards": [],
+  "materials": ["un quaderno", "una matita", "una finestra da cui si vede il cielo"],
+  "adultNotes": {
+    "materials": [
+      "Un quaderno o dei fogli",
+      "Matite (anche un pastello giallo)",
+      "Un calendario lunare (sul telefono) per scegliere sere in cui la Luna è visibile"
+    ],
+    "safety": [
+      "Si osserva dalla finestra o dal balcone, sempre con voi.",
+      "Se è nuvoloso, saltate la sera: non importa."
+    ],
+    "secret": "In circa due settimane la Luna passa da falce a piena (o viceversa): disegnandola ogni pochi giorni, lei vede con i suoi occhi che la forma cambia sempre nello stesso verso. Conviene iniziare pochi giorni dopo la luna nuova, quando la falce si vede la sera."
+  },
+  "coverPrompt": "Un quaderno aperto con cinque disegni della luna in fila, da falce a luna piena, fatti a matita da una bambina; dalla finestra si vede la luna vera. Il gufetto mascotte la saluta.",
+  "steps": [
+    {
+      "text": "stasera cerca la luna dalla finestra con l'adulto. disegnala.",
+      "imageAlt": "la bambina guarda la luna alla finestra",
+      "imagePrompt": "La bambina, di spalle, guarda dalla finestra una falce di luna in cielo; accanto a lei un quaderno e una matita.",
+      "day": 1
+    },
+    {
+      "text": "guarda di nuovo la luna. è più grande o più piccola?",
+      "imageAlt": "una luna più grande in cielo",
+      "imagePrompt": "Dalla finestra si vede una mezza luna; la mano della bambina disegna sul quaderno.",
+      "day": 4
+    },
+    {
+      "text": "disegnala ancora. sta cambiando forma, piano piano.",
+      "imageAlt": "disegni della luna sul quaderno",
+      "imagePrompt": "Il quaderno con tre disegni della luna, ognuno più pieno del precedente; il gufetto mascotte li conta.",
+      "day": 7
+    },
+    {
+      "text": "ancora un disegno. la luna è quasi tonda?",
+      "imageAlt": "una luna quasi piena",
+      "imagePrompt": "Una luna quasi piena brilla sopra i tetti; la bambina, di spalle, la indica.",
+      "day": 10
+    },
+    {
+      "text": "stellarium! guarda tutti i disegni insieme. la luna è cambiata!",
+      "imageAlt": "tutti i disegni della luna in fila",
+      "imagePrompt": "Il quaderno aperto con cinque lune disegnate in fila, da falce a piena, circondate da stelline dorate.",
+      "day": 14
+    }
+  ],
+  "finalMessage": "hai seguito la luna per due settimane. sei un'astronoma!",
+  "sticker": {
+    "id": "luna-piena",
+    "label": "luna piena",
+    "prompt": "Adesivo rotondo: una luna piena dorata con i crateri morbidi e il gufetto mascotte seduto sopra, contorno bianco spesso da adesivo, sfondo trasparente."
+  },
+  "diary": true
+}

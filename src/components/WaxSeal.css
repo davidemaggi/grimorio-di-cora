@@ -5,50 +5,37 @@
   background: transparent;
 }
 
+/* Ceralacca: bordo irregolare con un raggio organico, disco impresso al centro. */
 .wax-seal--css {
   display: grid;
   place-items: center;
-  background: radial-gradient(circle at 35% 30%, #b84545, #7d1d1d 55%, #4f0f0f 80%);
-  box-shadow:
-    inset 0 0 0 10px rgb(0 0 0 / 0.12),
-    inset 0 0 0 12px rgb(255 255 255 / 0.08),
-    0 4px 10px rgb(0 0 0 / 0.35);
-  /* Bordo irregolare della ceralacca. */
-  clip-path: polygon(
-    50% 0%,
-    61% 4%,
-    72% 2%,
-    80% 10%,
-    91% 12%,
-    94% 24%,
-    100% 33%,
-    97% 45%,
-    100% 56%,
-    94% 66%,
-    95% 78%,
-    85% 86%,
-    79% 96%,
-    67% 95%,
-    57% 100%,
-    46% 96%,
-    35% 99%,
-    26% 91%,
-    15% 89%,
-    10% 78%,
-    2% 69%,
-    5% 57%,
-    0% 46%,
-    5% 35%,
-    3% 24%,
-    12% 16%,
-    19% 6%,
-    31% 5%,
-    41% 0%
+  border-radius: 47% 53% 44% 56% / 55% 45% 55% 45%;
+  background: radial-gradient(
+    circle at 35% 30%,
+    #b04040,
+    var(--vermilion) 55%,
+    var(--vermilion-deep) 85%
   );
+  box-shadow:
+    inset 0 -6px 10px rgb(0 0 0 / 0.3),
+    inset 0 4px 6px rgb(255 200 180 / 0.2),
+    0 4px 10px rgb(0 0 0 / 0.35);
 }
 
-.wax-seal--css span {
-  font-size: 64px;
-  color: rgb(255 210 190 / 0.55);
-  text-shadow: 0 -2px 0 rgb(0 0 0 / 0.35);
+.wax-seal__disc {
+  display: grid;
+  place-items: center;
+  width: 74%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  box-shadow:
+    inset 0 3px 5px rgb(0 0 0 / 0.45),
+    0 1px 0 rgb(255 200 180 / 0.25);
+  padding: 13%;
+}
+
+/* Il gufetto impresso nella cera: niente oro, solo rilievo. */
+.wax-seal__owl {
+  color: rgb(255 205 190 / 0.6);
+  opacity: 0.75;
 }

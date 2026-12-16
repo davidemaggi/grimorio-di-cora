@@ -1,0 +1,63 @@
+{
+  "id": "erbario-magico",
+  "title": "l'erbario magico",
+  "subtitle": "foglie e fiori conservati per sempre!",
+  "withAdult": false,
+  "durationMin": 20,
+  "difficulty": 1,
+  "hazards": [],
+  "materials": [
+    "foglie e fiori caduti a terra",
+    "carta da cucina",
+    "un libro pesante",
+    "un foglio e la colla stick"
+  ],
+  "adultNotes": {
+    "materials": [
+      "Foglie e fiori già caduti, asciutti",
+      "Carta da cucina o da giornale",
+      "Libri pesanti",
+      "Colla stick e un cartoncino"
+    ],
+    "safety": [
+      "Raccogliete solo foglie e fiori caduti a terra; evitate ortiche, bacche e funghi.",
+      "Lavatevi le mani dopo la raccolta.",
+      "Non raccogliete piante nei parchi protetti."
+    ],
+    "secret": "La pressione e la carta assorbente tolgono lentamente l'acqua alle foglie, che si seccano piatte mantenendo forma e (in parte) colore. Ci vogliono 7-10 giorni; cambiare la carta dopo 2-3 giorni aiuta."
+  },
+  "coverPrompt": "Un quaderno aperto con foglie d'autunno e fiorellini pressati incollati in pagina, accanto una lente d'ingrandimento. Il gufetto mascotte tiene una foglia di quercia come un ombrello.",
+  "steps": [
+    {
+      "text": "raccogli foglie e fiori caduti a terra. scegli i più belli.",
+      "imageAlt": "foglie raccolte da terra",
+      "imagePrompt": "La mano di una bambina raccoglie una foglia rossa da un prato d'autunno; un cestino con altre foglie accanto."
+    },
+    {
+      "text": "mettili tra due fogli di carta da cucina.",
+      "imageAlt": "foglie tra due fogli di carta",
+      "imagePrompt": "Le mani della bambina sistemano foglie e fiori su un foglio di carta da cucina e li coprono con un altro."
+    },
+    {
+      "text": "chiudili dentro un libro pesante. sopra metti altri libri.",
+      "imageAlt": "una pila di libri sopra le foglie",
+      "imagePrompt": "Le mani della bambina chiudono un grosso libro e ci impilano sopra altri libri; il gufetto mascotte si siede in cima."
+    },
+    {
+      "text": "di' la formula: germoglius! aspetta una settimana.",
+      "imageAlt": "la pila di libri e un calendario",
+      "imagePrompt": "Una pila di libri su uno scaffale accanto a un calendario senza scritte con sette crocette disegnate."
+    },
+    {
+      "text": "incolla le foglie su un foglio. ecco il tuo erbario!",
+      "imageAlt": "foglie incollate su un foglio",
+      "imagePrompt": "Le mani della bambina incollano foglie piatte e colorate su un cartoncino; il gufetto mascotte le guarda con la lente."
+    }
+  ],
+  "finalMessage": "il tuo erbario è pronto. ogni foglia è un tesoro!",
+  "sticker": {
+    "id": "foglia-d-oro",
+    "label": "foglia d'oro",
+    "prompt": "Adesivo rotondo: una foglia di quercia dorata pressata, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

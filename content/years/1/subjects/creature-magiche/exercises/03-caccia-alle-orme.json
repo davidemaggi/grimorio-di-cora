@@ -1,0 +1,55 @@
+{
+  "id": "caccia-alle-orme",
+  "title": "la caccia alle orme",
+  "subtitle": "una creatura misteriosa è passata di qui!",
+  "withAdult": true,
+  "durationMin": 20,
+  "difficulty": 1,
+  "hazards": [],
+  "materials": ["orme di carta preparate dall'adulto", "una piccola sorpresa", "carta e matite"],
+  "adultNotes": {
+    "materials": [
+      "10-12 orme disegnate su fogli o post-it (zampe con tre dita, come un uccello magico)",
+      "Una piccola sorpresa da trovare alla fine (un disegno, un adesivo, la creatura di pigna)"
+    ],
+    "safety": [
+      "Mettete le orme solo sul pavimento e in posti sicuri, non sulle scale e non in alto.",
+      "Non nascondete nulla in luoghi con prese, prodotti per la pulizia o farmaci."
+    ],
+    "secret": "Preparate voi il percorso prima: le orme, una ogni passo, portano dalla sua stanza al nascondiglio della sorpresa. Fate che ogni orma \"punti\" verso la successiva, così impara a seguire una direzione."
+  },
+  "coverPrompt": "Un corridoio di casa con orme di carta a tre dita in fila sul pavimento che girano dietro un angolo; la bambina apprendista, di spalle, le segue con una lente. Il gufetto mascotte vola davanti.",
+  "steps": [
+    {
+      "text": "una creatura ha lasciato orme in casa! l'adulto le ha viste.",
+      "imageAlt": "orme di carta sul pavimento",
+      "imagePrompt": "Orme di carta a tre dita sparse sul pavimento di una casa; la bambina, di spalle, le scopre sorpresa."
+    },
+    {
+      "text": "trova la prima orma. guarda verso dove punta.",
+      "imageAlt": "la prima orma che punta avanti",
+      "imagePrompt": "Primo piano di un'orma di carta sul pavimento; il dito della bambina indica la direzione delle dita."
+    },
+    {
+      "text": "segui le orme una dopo l'altra. contale ad alta voce!",
+      "imageAlt": "la bambina segue le orme",
+      "imagePrompt": "La bambina, vista di lato, cammina in punta di piedi seguendo le orme; il gufetto mascotte conta sulle piume."
+    },
+    {
+      "text": "l'ultima orma porta a una sorpresa. che cos'è?",
+      "imageAlt": "una sorpresa nascosta",
+      "imagePrompt": "Dietro un cuscino del divano spunta una piccola sorpresa; la mano della bambina la scopre."
+    },
+    {
+      "text": "zampettus! disegna la creatura che ha lasciato le orme.",
+      "imageAlt": "il disegno di una creatura magica",
+      "imagePrompt": "Un foglio con il disegno di una creatura magica con zampe a tre dita; la bambina apprendista colora, scintille dorate."
+    }
+  ],
+  "finalMessage": "hai seguito le orme fino alla fine. che esploratrice!",
+  "sticker": {
+    "id": "orma-magica",
+    "label": "orma magica",
+    "prompt": "Adesivo rotondo: un'orma dorata a tre dita con stelline, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}

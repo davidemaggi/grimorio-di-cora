@@ -1,0 +1,66 @@
+{
+  "id": "latte-magico",
+  "title": "il latte magico",
+  "subtitle": "i colori scappano e danzano nel latte!",
+  "withAdult": true,
+  "durationMin": 10,
+  "difficulty": 1,
+  "hazards": ["liquid", "mess"],
+  "materials": [
+    "un piatto fondo",
+    "un po' di latte",
+    "colorante alimentare di tre colori",
+    "un bastoncino cotonato",
+    "un goccio di detersivo per piatti"
+  ],
+  "adultNotes": {
+    "materials": [
+      "Latte intero (più grassi = effetto migliore), circa 1 cm nel piatto",
+      "Coloranti alimentari liquidi",
+      "Detersivo per piatti",
+      "Un bastoncino cotonato",
+      "Un vassoio o una tovaglia lavabile"
+    ],
+    "safety": [
+      "Mettete voi il detersivo sul bastoncino: non deve finire in bocca o negli occhi.",
+      "Il latte usato non si beve: alla fine buttatelo nel lavandino.",
+      "Il colorante macchia: grembiule e tovaglia lavabile.",
+      "Lavatevi le mani alla fine."
+    ],
+    "secret": "Il detersivo abbassa la tensione superficiale del latte e si lega ai grassi: le molecole di grasso si spostano velocemente e trascinano i colori, che sembrano esplodere e danzare. Quando il detersivo si è distribuito ovunque, il movimento si ferma."
+  },
+  "coverPrompt": "Un piatto bianco pieno di latte dove esplodono vortici di colore rosso, blu e giallo come fuochi d'artificio. Il gufetto mascotte si sporge dal bordo del piatto, incantato.",
+  "steps": [
+    {
+      "text": "versa il latte nel piatto. basta coprire il fondo.",
+      "imageAlt": "il latte versato in un piatto fondo",
+      "imagePrompt": "Le mani di una bambina versano latte bianco da una piccola caraffa in un piatto fondo appoggiato su un vassoio."
+    },
+    {
+      "text": "metti gocce di colore al centro del latte. una goccia per colore.",
+      "imageAlt": "gocce colorate nel latte bianco",
+      "imagePrompt": "Vista dall'alto: gocce rosse, blu e gialle galleggiano vicine al centro del latte bianco nel piatto; la mano della bambina tiene una boccetta."
+    },
+    {
+      "text": "l'adulto mette un goccio di detersivo sul bastoncino.",
+      "imageAlt": "un adulto prepara il bastoncino",
+      "imagePrompt": "Primo piano: una mano adulta fa cadere una goccia di detersivo sulla punta di un bastoncino cotonato tenuto dalla bambina."
+    },
+    {
+      "text": "tocca il centro con il bastoncino. conta fino a tre. i colori scappano e danzano!",
+      "imageAlt": "i colori si allargano nel latte",
+      "imagePrompt": "La mano della bambina tocca il centro del latte con il bastoncino: i colori scappano verso il bordo in vortici e spirali. Il gufetto mascotte salta indietro sorpreso."
+    },
+    {
+      "text": "di' la formula: bollibollus! tocca un altro punto e guarda ancora.",
+      "imageAlt": "vortici di colore nel piatto",
+      "imagePrompt": "Il piatto è un vortice di colori mescolati come un dipinto. La bambina apprendista, di lato, ride; scintille dorate intorno."
+    }
+  ],
+  "finalMessage": "hai fatto danzare i colori. sei una pozionista bravissima!",
+  "sticker": {
+    "id": "latte-danzante",
+    "label": "latte danzante",
+    "prompt": "Adesivo rotondo: un piattino bianco con una spirale di colori rosso, blu e giallo, contorno bianco spesso da adesivo, sfondo trasparente."
+  }
+}
