@@ -1,0 +1,136 @@
+.page-dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  min-height: 24px;
+}
+
+.page-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: rgb(90 65 40 / 0.25);
+}
+
+.page-dot--on {
+  width: 22px;
+  height: 22px;
+  background: var(--amber);
+  box-shadow: 0 0 0 3px rgb(201 124 29 / 0.3);
+}
+
+.ex-opening,
+.ex-done {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.ex-subtitle {
+  color: var(--ink-soft);
+  font-weight: 700;
+}
+
+.ex-materials-title {
+  font-size: var(--text-body);
+  font-family: var(--font-body);
+  color: var(--forest);
+}
+
+.ex-materials {
+  margin: 0;
+  padding-left: 1.1em;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ex-materials li::marker {
+  content: '✦ ';
+  color: var(--gold);
+}
+
+.ex-start {
+  align-self: center;
+  margin: 8px 0 12px;
+}
+
+.ex-step {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.ex-step__text {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ex-step__sentence {
+  font-size: calc(var(--text-body) * 1.08);
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+.ex-day {
+  align-self: flex-start;
+  padding: 4px 16px;
+  border-radius: 999px;
+  background: var(--forest);
+  color: var(--parchment-light);
+  font-weight: 700;
+}
+
+.ex-diary {
+  align-self: flex-start;
+}
+
+/* Tablet in orizzontale: immagine a sinistra, testo a destra. */
+@media (min-width: 900px) and (orientation: landscape) {
+  .ex-step {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    align-items: center;
+    gap: 36px;
+  }
+}
+
+.ex-done {
+  align-items: center;
+  text-align: center;
+}
+
+.ex-done__sticker {
+  position: relative;
+  width: min(62vw, 280px);
+  margin: 10px 0;
+}
+
+.ex-done__message {
+  font-weight: 700;
+}
+
+.ex-done__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.sparkles {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.sparkle {
+  position: absolute;
+  font-size: 34px;
+  color: var(--gold);
+  text-shadow: 0 0 10px rgb(255 210 120 / 0.9);
+}

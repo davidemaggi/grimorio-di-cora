@@ -1,6 +1,6 @@
 // Immagine del libro. Se il file non esiste ancora (404, offline o non ancora generato da Codex)
 // mostra un segnaposto in stile pergamena con il testo alternativo.
-import { useState } from 'react'
+import { useState, type ReactNode } from 'react'
 import { assetUrl } from '../lib/assets'
 import './MagicImage.css'
 
@@ -13,16 +13,33 @@ interface Props {
   /** Nasconde il testo nel segnaposto (per miniature piccole). */
   compact?: boolean
   className?: string
+  /** Segnaposto personalizzato al posto di quello standard. */
+  fallback?: ReactNode
 }
 
-export function MagicImage({ src, alt, ratio = '4 / 3', compact = false, className = '' }: Props) {
+export function MagicImage({
+  src,
+  alt,
+  ratio = '4 / 3',
+  compact = false,
+  className = '',
+  fallback,
+}: Props) {
   // La chiave su src azzera lo stato quando cambia immagine.
-  return <MagicImageInner key={src} {...{ src, alt, ratio, compact, className }} />
+  return <MagicImageInner key={src} {...{ src, alt, ratio, compact, className, fallback }} />
 }
 
-function MagicImageInner({ src, alt, ratio, compact, className }: Required<Props>) {
+function MagicImageInner({
+  src,
+  alt,
+  ratio,
+  compact,
+  className,
+  fallback,
+}: Required<Omit<Props, 'fallback'>> & Pick<Props, 'fallback'>) {
   const [missing, setMissing] = useState(false)
 
+  if (missing && fallback) return <>{fallback}</>
   if (missing) {
     return (
       <div

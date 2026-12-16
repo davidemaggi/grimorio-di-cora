@@ -1,10 +1,47 @@
-import { Link } from 'react-router-dom'
+// "I miei adesivi": in fondo al libro, gli adesivi raccolti e le sagome di quelli ancora da guadagnare.
+import { book } from '../content'
+import { BookPage } from '../components/BookPage'
+import { ReadAloudButton } from '../components/ReadAloudButton'
+import { Sticker } from '../components/Sticker'
+import { useProgress } from '../lib/progress'
+import './StickersPage.css'
 
 export function StickersPage() {
+  const progress = useProgress()
+  const openYears = book.years.filter((y) => y.status === 'open')
+  const all = openYears.flatMap((y) => y.subjects.flatMap((s) => s.exercises))
+  const earned = all.filter((e) => progress.completed[e.key])
+
+  const readText =
+    earned.length === 0
+      ? 'i miei adesivi. fai una magia per vincere il primo adesivo!'
+      : `i miei adesivi. ne hai ${earned.length}: ${earned.map((e) => e.sticker.label).join(', ')}.`
+
   return (
-    <main className="kid-text">
-      <h1>i miei adesivi</h1>
-      <Link to="/index">indice</Link>
-    </main>
+    <BookPage prev={{ to: '/index', label: 'indice' }} center={<ReadAloudButton text={readText} />}>
+      <header>
+        <h1>i miei adesivi</h1>
+        <p className="kid-text stickers-count">
+          <span aria-hidden="true">⭐</span> {earned.length} / {all.length}
+        </p>
+      </header>
+      {openYears.map((year) => (
+        <section key={year.year} className="stickers-year">
+          <h2>{year.title}</h2>
+          {year.subjects.map((s) => (
+            <div key={s.id} className="stickers-subject">
+              <h3 style={{ color: s.color }}>{s.title}</h3>
+              <ul className="stickers-grid">
+                {s.exercises.map((e) => (
+                  <li key={e.id}>
+                    <Sticker exercise={e} locked={!progress.completed[e.key]} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </section>
+      ))}
+    </BookPage>
   )
 }

@@ -1,0 +1,52 @@
+.adult-box {
+  border: 3px solid var(--forest);
+  border-radius: 14px;
+  background: rgb(255 255 255 / 0.45);
+}
+
+.adult-box__summary {
+  min-height: var(--touch);
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  padding: 0 16px;
+  font-weight: 700;
+  color: var(--forest);
+  cursor: pointer;
+  list-style: none;
+}
+
+.adult-box__summary::-webkit-details-marker {
+  display: none;
+}
+
+.adult-box__summary::after {
+  content: '▾';
+  margin-left: auto;
+}
+
+.adult-box[open] .adult-box__summary::after {
+  content: '▴';
+}
+
+/* Testo per adulti: normale, più piccolo, ma comunque comodo da leggere. */
+.adult-box__body {
+  padding: 0 18px 18px;
+  font-size: 18px;
+  line-height: 1.5;
+  text-transform: none;
+  letter-spacing: 0;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.adult-box__body h4 {
+  margin: 14px 0 4px;
+  font-size: 18px;
+  color: var(--forest);
+}
+
+.adult-box__body ul {
+  margin: 0;
+  padding-left: 1.2em;
+}

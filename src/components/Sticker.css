@@ -1,0 +1,44 @@
+.sticker {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+.sticker--image {
+  background: transparent;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 6px rgb(0 0 0 / 0.3));
+}
+
+.sticker--css {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12%;
+  text-align: center;
+  background: radial-gradient(circle at 35% 30%, #fff3c4, #f0c75a 55%, #c9952c);
+  border: 6px solid #fff;
+  box-shadow: 0 4px 10px rgb(0 0 0 / 0.3);
+  color: var(--bordeaux);
+}
+
+.sticker__star {
+  font-size: 2.2em;
+  line-height: 1;
+}
+
+.sticker__label {
+  font-weight: 700;
+  font-size: clamp(24px, 0.8em, 28px);
+  line-height: 1.1;
+}
+
+.sticker--locked {
+  display: grid;
+  place-items: center;
+  border: 5px dashed rgb(90 65 40 / 0.4);
+  color: rgb(90 65 40 / 0.45);
+  font-size: 2em;
+  font-weight: 700;
+}

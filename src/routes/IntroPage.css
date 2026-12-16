@@ -1,0 +1,79 @@
+.intro {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 70%, #3b2210, #120a05 70%);
+  cursor: pointer;
+}
+
+.intro__image {
+  position: absolute;
+  inset: 0;
+  background: var(--intro-image) center / cover no-repeat;
+  opacity: 0.85;
+}
+
+/* Luce di candela che tremola (solo luce, nessuna fiamma da imitare). */
+.intro__candle {
+  position: absolute;
+  left: 50%;
+  top: 62%;
+  width: 140vmax;
+  height: 140vmax;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(
+    circle,
+    rgb(255 196 110 / 0.55),
+    rgb(255 150 60 / 0.15) 25%,
+    transparent 50%
+  );
+  animation: candle-flicker 2.2s ease-in-out infinite alternate;
+  mix-blend-mode: screen;
+}
+
+@keyframes candle-flicker {
+  0% {
+    opacity: 0.75;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  40% {
+    opacity: 0.95;
+    transform: translate(-50.5%, -49.5%) scale(1.03);
+  }
+  70% {
+    opacity: 0.8;
+    transform: translate(-49.5%, -50%) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50.5%) scale(1.02);
+  }
+}
+
+.intro__dust {
+  position: absolute;
+  bottom: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff6d0, #e2c26a 60%, transparent 70%);
+  box-shadow: 0 0 10px 2px rgb(255 215 120 / 0.7);
+}
+
+.intro__sparkle {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 30vmin;
+  color: #ffe7a3;
+  text-shadow:
+    0 0 30px rgb(255 210 120 / 0.9),
+    0 0 80px rgb(255 180 80 / 0.6);
+  pointer-events: none;
+}
+
+.intro__flash {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, #fff8e1, #f3e0b0 60%, var(--leather));
+  pointer-events: none;
+}

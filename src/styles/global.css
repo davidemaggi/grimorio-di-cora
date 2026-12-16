@@ -1,7 +1,8 @@
 /* Stili globali del Grimorio: mobile first (telefono in verticale), poi tablet. */
 @import '@fontsource/andika/latin-400.css';
 @import '@fontsource/andika/latin-700.css';
-@import '@fontsource/cinzel-decorative/latin-700.css';
+@import '@fontsource/cinzel/latin-700.css';
+@import '@fontsource/caveat/latin-700.css';
 
 :root {
   --parchment: #f3e6c4;
@@ -18,7 +19,7 @@
   --leather: #4a2416;
 
   --font-body: 'Andika', 'Atkinson Hyperlegible', system-ui, sans-serif;
-  --font-title: 'Cinzel Decorative', 'Andika', serif;
+  --font-title: 'Cinzel', 'Andika', serif;
 
   /* Corpo ≥ 28px sul telefono, cresce un po' sul tablet. */
   --text-body: clamp(28px, 2.2vw + 20px, 36px);
@@ -159,4 +160,12 @@ button {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+:root {
+  --parchment-gradient:
+    radial-gradient(ellipse at 20% 10%, rgb(255 252 240 / 0.8), transparent 55%),
+    radial-gradient(ellipse at 85% 90%, rgb(170 120 60 / 0.22), transparent 60%),
+    radial-gradient(ellipse at 90% 15%, rgb(190 140 70 / 0.15), transparent 45%),
+    linear-gradient(var(--parchment), var(--parchment));
 }

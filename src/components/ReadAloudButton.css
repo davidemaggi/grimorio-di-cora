@@ -1,0 +1,28 @@
+.read-aloud {
+  width: 76px;
+  height: var(--touch);
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  font-size: 34px;
+  background: linear-gradient(180deg, #f2d27c, var(--gold));
+  border: 3px solid #8a6418;
+  box-shadow: 0 3px 0 #8a6418;
+}
+
+.read-aloud:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #8a6418;
+}
+
+.read-aloud--speaking {
+  animation: read-pulse 1s ease-in-out infinite alternate;
+}
+
+@keyframes read-pulse {
+  to {
+    box-shadow:
+      0 3px 0 #8a6418,
+      0 0 0 10px rgb(226 194 106 / 0.45);
+  }
+}

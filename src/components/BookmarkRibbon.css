@@ -1,0 +1,32 @@
+.ribbon {
+  position: absolute;
+  top: -4px;
+  right: 18px;
+  z-index: 5;
+  width: 64px;
+  height: 112px;
+  padding-top: 26px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: linear-gradient(90deg, #6e1f1f, #8f2b2b 45%, #6e1f1f);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+  box-shadow: 0 4px 10px rgb(0 0 0 / 0.3);
+  filter: drop-shadow(0 3px 3px rgb(0 0 0 / 0.35));
+}
+
+.ribbon__icon {
+  font-size: 34px;
+  line-height: 1;
+  filter: saturate(0.8);
+}
+
+.ribbon:active {
+  transform: translateY(6px);
+}
+
+@media (min-width: 768px) {
+  .ribbon {
+    right: 36px;
+  }
+}

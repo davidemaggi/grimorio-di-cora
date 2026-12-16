@@ -1,0 +1,97 @@
+.index-head {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+  padding-right: 0 !important;
+}
+
+.index-year {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.index-year h2 {
+  border-bottom: 3px solid var(--gold);
+  padding-bottom: 4px;
+}
+
+.index-subjects {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.subject-card {
+  width: 100%;
+  min-height: var(--touch);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 10px 12px;
+  text-align: left;
+  border-radius: 16px;
+  background: rgb(255 255 255 / 0.5);
+  border: 3px solid var(--subject-color);
+  border-left-width: 14px;
+  box-shadow: 0 4px 0 rgb(90 60 30 / 0.25);
+}
+
+.subject-card:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+
+.subject-card__title {
+  font-weight: 700;
+  color: var(--subject-color);
+  padding: 0 6px;
+}
+
+.subject-card__progress {
+  display: flex;
+  gap: 4px;
+  padding: 0 6px;
+  font-size: 30px;
+}
+
+.dot {
+  color: rgb(90 65 40 / 0.25);
+}
+
+.dot--done {
+  color: var(--amber);
+}
+
+.index-locked {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  min-height: 80px;
+  padding: 12px 18px;
+  border: 3px dashed rgb(90 65 40 / 0.45);
+  border-radius: 16px;
+  color: var(--ink-soft);
+  font-weight: 700;
+}
+
+.index-stickers {
+  align-self: center;
+  margin-top: 8px;
+}
+
+@media (min-width: 700px) {
+  .index-subjects {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1100px) {
+  .index-subjects {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}

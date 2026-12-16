@@ -1,0 +1,80 @@
+.page {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  /* Lo scroll verticale resta al browser, lo swipe orizzontale gira la pagina. */
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.page__content {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 28px 22px 12px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.page__nav {
+  display: grid;
+  grid-template-columns: var(--touch) 1fr var(--touch);
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px 14px 24px;
+  border-top: 2px dashed rgb(120 80 40 / 0.3);
+}
+
+.page__nav-center {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.page__arrow,
+.page__arrow-spacer {
+  width: var(--touch);
+  height: var(--touch);
+}
+
+.page__arrow {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--bordeaux);
+  color: var(--parchment-light);
+  font-size: 30px;
+  box-shadow:
+    0 3px 0 #3a0e0e,
+    0 6px 12px rgb(0 0 0 / 0.25);
+}
+
+.page__arrow:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #3a0e0e;
+}
+
+/* Freccia "avanti" a forma di angolo di pagina sollevato. */
+.page__arrow--next {
+  border-radius: 50% 50% 8px 50%;
+  background: linear-gradient(135deg, var(--bordeaux-light), var(--bordeaux) 60%);
+}
+
+@media (min-width: 768px) {
+  .page__content {
+    padding: 40px 48px 16px 56px;
+    gap: 28px;
+  }
+
+  .page__nav {
+    padding: 14px 32px 20px 48px;
+  }
+}
+
+/* Il primo blocco lascia spazio al nastro segnalibro. */
+.page--ribbon .page__content > :first-child {
+  padding-right: 64px;
+}

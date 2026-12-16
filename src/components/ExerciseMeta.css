@@ -1,0 +1,42 @@
+.exercise-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: center;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+  border: 3px solid currentColor;
+}
+
+.badge--adult {
+  color: var(--bordeaux);
+  background: #f7dcd0;
+}
+
+.badge--alone {
+  color: var(--forest);
+  background: #dcebd2;
+}
+
+.meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2em;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.meta__star {
+  color: rgb(90 65 40 / 0.3);
+}
+
+.meta__star--on {
+  color: var(--amber);
+}
