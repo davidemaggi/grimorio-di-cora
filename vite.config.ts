@@ -25,11 +25,11 @@ export default defineConfig({
         background_color: DESK,
         // Generate da assets/icon-master.png con `npm run icons` (gira da solo prima di dev e build).
         icons: [
-          { src: 'icons/pwa-64x64.png', sizes: '64x64', type: 'image/png' },
-          { src: 'icons/pwa-192x192.png', sizes: '192x192', type: 'image/png' },
-          { src: 'icons/pwa-512x512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+          { src: 'icons/pwa-64x64.png?v=2', sizes: '64x64', type: 'image/png' },
+          { src: 'icons/pwa-192x192.png?v=2', sizes: '192x192', type: 'image/png' },
+          { src: 'icons/pwa-512x512.png?v=2', sizes: '512x512', type: 'image/png', purpose: 'any' },
           {
-            src: 'icons/maskable-icon-512x512.png',
+            src: 'icons/maskable-icon-512x512.png?v=2',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'maskable',
