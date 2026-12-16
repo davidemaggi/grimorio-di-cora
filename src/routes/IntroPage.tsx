@@ -55,10 +55,15 @@ export function IntroPage() {
   if (skip) return null
 
   return (
-    <motion.main
+    <motion.div
       className="intro"
       style={{ '--intro-image': `url(${assetUrl(imagePaths.ui.intro)})` } as React.CSSProperties}
+      role="button"
+      tabIndex={0}
       onClick={() => turn('/cover', 0, true)}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') turn('/cover', 0, true)
+      }}
       aria-label="intro magica: tocca per continuare"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
@@ -93,6 +98,6 @@ export function IntroPage() {
         transition={{ duration: DURATION_MS / 1000, times: [0, 0.75, 0.9, 1] }}
         aria-hidden="true"
       />
-    </motion.main>
+    </motion.div>
   )
 }

@@ -17,7 +17,6 @@ export const imagePaths = {
     coverOpen: 'images/ui/cover-open.webp',
     seal: 'images/ui/seal.webp',
     parchment: 'images/ui/parchment.webp',
-    indexHeader: 'images/ui/index-header.webp',
   },
   iconMaster: 'assets/icon-master.png',
 } as const

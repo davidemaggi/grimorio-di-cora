@@ -32,6 +32,10 @@ jobs:
         run: npm test
       - name: Build
         run: npm run build
+      - name: Browser per i test end-to-end
+        run: npx playwright install --with-deps chromium
+      - name: Test end-to-end (Pixel 7, iPhone SE, iPad Mini)
+        run: npm run e2e
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist

@@ -11,3 +11,10 @@ playwright-report
 # Artefatti locali di impeccable
 .impeccable/review/
 .impeccable/hook.cache.json
+
+# Icone PWA generate da assets/icon-master.png (npm run icons)
+public/icons/
+
+# Playwright
+test-results/
+playwright-report/
